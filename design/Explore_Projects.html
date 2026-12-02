@@ -1,0 +1,499 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Projects — CodeVault</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="946fd84be1366c38===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#D2BBFF',
+        'on-primary': '#3F008E',
+        'primary-container': '#7C3AED',
+        'on-primary-container': '#EDE0FF',
+        'secondary': '#ADC6FF',
+        'on-secondary': '#002E6A',
+        'secondary-container': '#0566D9',
+        'on-secondary-container': '#E6ECFF',
+        'tertiary': '#FFB784',
+        'on-tertiary': '#4F2500',
+        'tertiary-container': '#A15100',
+        'on-tertiary-container': '#FFE0CD',
+        'success': '#4ADE80',
+        'on-success': '#052E16',
+        'success-container': '#14532D',
+        'on-success-container': '#DCFCE7',
+        'warning': '#FBBF24',
+        'on-warning': '#451A03',
+        'warning-container': '#78350F',
+        'on-warning-container': '#FEF3C7',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#111318',
+        'on-background': '#E2E2E9',
+        'surface': '#111318',
+        'surface-dim': '#111318',
+        'surface-bright': '#37393F',
+        'surface-container-lowest': '#0C0E13',
+        'surface-container-low': '#1A1B21',
+        'surface-container': '#1E2025',
+        'surface-container-high': '#282A2F',
+        'surface-container-highest': '#33353A',
+        'on-surface': '#E2E2E9',
+        'surface-variant': '#4A4455',
+        'on-surface-variant': '#CCC3D8',
+        'outline': '#958DA1',
+        'outline-variant': '#4A4455',
+        'inverse-surface': '#E2E2E9',
+        'inverse-on-surface': '#2E3036',
+        'inverse-primary': '#732EE4',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=Red+Hat+Mono:wght@400;500&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Global Sticky Navigation -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+      <a href="../home/Home.html" class="flex items-center gap-3 shrink-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBXGMgxOXW2gn_nvc-gy-2QxdsgiXUrp-dDX5rbEJazaKuL6RUsdDJae1YYaQkHFuG9TlIdaTxwP5MA41MHEkg3t7wt_EyvTQO-InSpvTEJJRJBhBVsjptIQem4eY-nt0NfcITIATmXChrKDzsNPNT9q17FxMwe9ntRRNeKxywKo5QGfeepHnUFBVOZe3wzF-1AnTlp49zbTFneilMcfWq0dZ7xaOuN6e55_XS6jjrBGghxSIezmm-Zxw" alt="CodeVault logo" class="w-9 h-9 rounded object-cover border border-outline-variant" data-stitch-original-src="4acb9ed8952e7bce===../../images/creator_avatar.jpg">
+        <span class="font-headline text-headline-sm text-on-surface">CodeVault</span>
+      </a>
+      <nav aria-label="Primary" class="hidden lg:flex items-center gap-1">
+        <a href="../home/Home.html" class="px-3.5 py-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">Home</a>
+        <a href="../explore-projects/ExploreProjects.html" aria-current="page" class="px-3.5 py-2 rounded bg-surface-container-high text-primary font-label text-label-lg">Projects</a>
+        <a href="../playlists/Playlists.html" class="px-3.5 py-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">Playlists</a>
+        <a href="../explore-projects/ExploreProjects.html" class="px-3.5 py-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">Categories</a>
+        <a href="../home/Home.html#about" class="px-3.5 py-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">About</a>
+      </nav>
+      <div class="flex items-center gap-2.5 shrink-0">
+        <a href="../explore-projects/ExploreProjects.html" aria-label="Search projects" class="inline-flex items-center justify-center w-9 h-9 rounded bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+        </a>
+        <a href="../home/Home.html#youtube-channel" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-md hover:border-outline transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">play_circle</span>
+          <span>YouTube</span>
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface cursor-pointer">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md lg:px-page-margin py-12">
+    <!-- Top Section -->
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-8 border-b border-outline-variant">
+      <div>
+        <h1 class="font-display text-display-md-mobile lg:text-display-md text-on-surface">Explore Projects</h1>
+        <p class="font-body text-body-lg text-on-surface-variant mt-2 max-w-prose">
+          Browse every open-source build from the channel. Filter by stack, difficulty, or category and download the complete ZIP.
+        </p>
+      </div>
+      <div class="flex items-center gap-3 shrink-0">
+        <span class="px-3 py-1.5 rounded-full bg-surface-container border border-outline-variant font-mono text-mono-sm text-on-surface-variant tabular-nums">64 projects available</span>
+      </div>
+    </div>
+
+    <!-- Search, Filters & Sort Bar -->
+    <section aria-label="Filter and sort projects" class="py-6 flex flex-col gap-4">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-3">
+        <!-- Search -->
+        <div class="lg:col-span-4 relative flex items-center">
+          <span class="material-symbols-outlined absolute left-3.5 text-outline text-title-md pointer-events-none" aria-hidden="true">search</span>
+          <input id="project-search" type="search" placeholder="Search projects, tags, or frameworks..." class="w-full pl-10 pr-4 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface placeholder:text-outline font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+        </div>
+
+        <!-- Filters -->
+        <div class="lg:col-span-8 grid grid-cols-2 sm:grid-cols-5 gap-3">
+          <select aria-label="Filter by category" class="px-3 py-2.5 rounded bg-surface-container border border-outline-variant text-on-surface font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary">
+            <option>All Categories</option>
+            <option>AI &amp; Machine Learning</option>
+            <option>Full-Stack Development</option>
+            <option>Frontend Development</option>
+            <option>Web Applications</option>
+            <option>Developer Tools</option>
+          </select>
+          <select aria-label="Filter by technology" class="px-3 py-2.5 rounded bg-surface-container border border-outline-variant text-on-surface font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary">
+            <option>All Technologies</option>
+            <option>React</option>
+            <option>Next.js</option>
+            <option>TypeScript</option>
+            <option>Python</option>
+            <option>Node.js</option>
+            <option>PostgreSQL</option>
+          </select>
+          <select aria-label="Filter by project type" class="px-3 py-2.5 rounded bg-surface-container border border-outline-variant text-on-surface font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary">
+            <option>All Types</option>
+            <option>Web App</option>
+            <option>CLI Tool</option>
+            <option>API Service</option>
+            <option>Starter Kit</option>
+          </select>
+          <select aria-label="Filter by difficulty" class="px-3 py-2.5 rounded bg-surface-container border border-outline-variant text-on-surface font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary">
+            <option>All Levels</option>
+            <option>Beginner</option>
+            <option>Intermediate</option>
+            <option>Advanced</option>
+          </select>
+          <select aria-label="Sort projects" class="col-span-2 sm:col-span-1 px-3 py-2.5 rounded bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-md focus:border-primary focus:ring-1 focus:ring-primary">
+            <option>Sort: Latest</option>
+            <option>Most Downloaded</option>
+            <option>Featured</option>
+            <option>Oldest</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- View State Switcher (Grid / Empty / Loading) -->
+      <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="font-label text-label-md text-outline">Active:</span>
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-high border border-outline-variant font-label text-label-md text-on-surface">
+            <span>All 64 Projects</span>
+          </span>
+        </div>
+        <div class="flex items-center gap-2" role="group" aria-label="Preview states">
+          <button type="button" onclick="setViewState(&#39;grid&#39;)" id="btn-state-grid" class="px-3 py-1.5 rounded bg-primary-container text-on-primary-container font-label text-label-md cursor-pointer">Results (6)</button>
+          <button type="button" onclick="setViewState(&#39;empty&#39;)" id="btn-state-empty" class="px-3 py-1.5 rounded bg-surface-container border border-outline-variant text-on-surface-variant font-label text-label-md hover:text-on-surface cursor-pointer">Empty State</button>
+          <button type="button" onclick="setViewState(&#39;loading&#39;)" id="btn-state-loading" class="px-3 py-1.5 rounded bg-surface-container border border-outline-variant text-on-surface-variant font-label text-label-md hover:text-on-surface cursor-pointer">Skeleton</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Results Grid -->
+    <section id="view-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+      <!-- Card 1 -->
+      <article class="h-full flex flex-col justify-between rounded-md bg-surface-container border border-outline-variant overflow-hidden hover:border-outline transition-colors duration-state-change">
+        <div>
+          <div class="aspect-video w-full bg-surface-container-lowest overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBm8TrhFvgzI26CntrqOpxhUb_auAbAsgd9Y-14S1JhgfbnNDDpU2jInaY6MWHv0XHLM3XCAEnoU1Zyir6cmvU3SvKdE5Lqw6sJ7f3h-dLblp-o6-QRgt3Ir4d5glr-4hXbP7Yz4DLsy7VnOUYpdgmPvk28XAUSOFxFAO-rXSDU-2UJerau8oTkYKldyaVYxH24-xoyKCyFztS1uPpswCAtoxsRLeVO7Hr5tQPBRjyRltzDRp_09evmGW54cIo4U_s" alt="AI Video Clipper" class="w-full h-full object-cover" data-stitch-original-src="80908780eec35764===../../images/thumb_ai_video_clipper.jpg">
+          </div>
+          <div class="p-5 flex flex-col gap-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-sm text-primary">AI &amp; Machine Learning</span>
+              <span class="px-2 py-0.5 rounded bg-surface-container-high font-label text-label-sm text-on-surface-variant">Advanced</span>
+            </div>
+            <h2 class="font-title text-title-lg text-on-surface">AI Video Clipper</h2>
+            <p class="font-body text-body-md text-on-surface-variant">Detect highlights in long recordings and export captioned vertical clips with FFmpeg and Whisper.</p>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high border border-outline-variant font-label text-label-md text-on-surface-variant">React</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high border border-outline-variant font-label text-label-md text-on-surface-variant">TypeScript</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high border border-outline-variant font-label text-label-md text-on-surface-variant">Python</span>
+            </div>
+          </div>
+        </div>
+        <footer class="px-5 pb-5 pt-2 flex items-center justify-between gap-3">
+          <span class="font-mono text-mono-sm text-outline tabular-nums">Nov 28, 2026</span>
+          <a href="../project-details/ProjectDetails.html" class="px-4 py-2 rounded bg-primary-container text-on-primary-container font-label text-label-md hover:bg-inverse-primary transition-colors duration-state-change">View Details</a>
+        </footer>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="h-full flex flex-col justify-between rounded-md bg-surface-container border border-outline-variant overflow-hidden hover:border-outline transition-colors duration-state-change">
+        <div>
+          <div class="aspect-video w-full bg-surface-container-lowest overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBsW16EroLGwdNpBy8zJLhk9LW75hbwXCozDBGrPqbZ1R3eZlx2TpZXjJ9z3qbmLPVmFHsm_c-VMVQZhBZc_c8WYHAIOi0CLxV_OOiIzJcMbfxd3JVsyuH0VSYlsELe2VyAO16vmpSK9SPFUAF4AoYhKZB09-I2hsdXccMF9rlP7w4x3zS0zPa2XdMUoX2zHwxGqCj2Tya5qbh5cNKdPfZ8XxnWz-MnzxrbuUCLbgu-LmxEmWpxaJTzSYs" alt="AI Chatbot" class="w-full h-full object-cover" data-stitch-original-src="5a4d18171966b2fa===../../images/thumb_ai_chatbot.jpg">
+          </div>
+          <div class="p-5 flex flex-col gap-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-sm text-primary">AI &amp; Machine Learning</span>
+              <span class="px-2 py-0.5 rounded bg-surface-container-high font-label text-label-sm text-on-surface-variant">Intermediate</span>
+            </div>
+            <h2 class="font-title text-title-lg text-on-surface">AI Chatbot</h2>
+            <p class="font-body text-body-md text-on-surface-variant">Streaming RAG assistant with local document indexing, FastAPI WebSockets, and code highlighting.</p>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high border border-outline-variant font-label text-label-md text-on-surface-variant">Python</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high border border-outline-variant font-label text-label-md text-on-surface-variant">FastAPI</span>
+            </div>
+          </div>
+        </div>
+        <footer class="px-5 pb-5 pt-2 flex items-center justify-between gap-3">
+          <span class="font-mono text-mono-sm text-outline tabular-nums">Nov 24, 2026</span>
+          <a href="../project-details/ProjectDetails.html" class="px-4 py-2 rounded bg-primary-container text-on-primary-container font-label text-label-md hover:bg-inverse-primary transition-colors duration-state-change">View Details</a>
+        </footer>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="h-full flex flex-col justify-between rounded-md bg-surface-container border border-outline-variant overflow-hidden hover:border-outline transition-colors duration-state-change">
+        <div>
+          <div class="aspect-video w-full bg-surface-container-lowest overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDJTIUzli3QKWXXZFOWFsL9sGNuoiaIiLx0Fx4L3HDUkXGx66F36BrN9TccFzS51UAJl1qAOV6e1INnEXO3wSuTM7YzFMSypsDuD53I41lYfJo2pih1WvAtlTohDsv7F3Wn12YFRTbSGur-nOzHpOplUsIKYtQOodICiM-t4NN9y7w_2eIXGZ0U6QdeTqu8JQygwSlE9FUQn2ZSWrWjUxGlmA2LJbrzRicPjTKYNCqQRoeaXEkLCkC2OvO-01DmHbJr7Q" alt="Developer Portfolio Builder" class="w-full h-full object-cover" data-stitch-original-src="db1e8ea7c7ab1407===../../images/thumb_portfolio_builder.jpg">
+          </div>
+          <div class="p-5 flex flex-col gap-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-sm text-secondary">Full-Stack Development</span>
+              <span class="px-2 py-0.5 rounded bg-surface-container-high font-label text-label-sm text-on-surface-variant">Intermediate</span>
+            </div>
+            <h2 class="font-title text-title-lg text-on-surface">Developer Portfolio Builder</h2>
+            <p class="font-body text-body-md text-on-surface-variant">Visual block-based site generator exporting clean Next.js App Router code and MDX routes.</p>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high border border-outline-variant font-label text-label-md text-on-surface-variant">Next.js</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high border border-outline-variant font-label text-label-md text-on-surface-variant">TypeScript</span>
+            </div>
+          </div>
+        </div>
+        <footer class="px-5 pb-5 pt-2 flex items-center justify-between gap-3">
+          <span class="font-mono text-mono-sm text-outline tabular-nums">Nov 19, 2026</span>
+          <a href="../project-details/ProjectDetails.html" class="px-4 py-2 rounded bg-primary-container text-on-primary-container font-label text-label-md hover:bg-inverse-primary transition-colors duration-state-change">View Details</a>
+        </footer>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="h-full flex flex-col justify-between rounded-md bg-surface-container border border-outline-variant overflow-hidden hover:border-outline transition-colors duration-state-change">
+        <div>
+          <div class="aspect-video w-full bg-surface-container-lowest overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDACAzOFvKzSifL7AgrfoJSEp6RZjxG3VDCTzepfosLUAYc6v5kEryTEWBaC1sS7z-Km1Ysr99HbqKKM8NuTUin-PbNAsJuEOyOUocNbgeVmzq9mSzLmIbGO8Ksxkidz1w0jXQDArMKAlhusOFE2ZuCY_fmW_-yhJEO5U6ebaBoOAHr59WnsA3W2ssKMc4XJ-46lzJJyTNfK13FtSo9ZMX9PU6_p7552qlOEpynUFMbsq4JvfsunEo_UNtHosWPzYU" alt="Expense Tracker" class="w-full h-full object-cover" data-stitch-original-src="7bb54b00c6114a67===../../images/thumb_expense_tracker.jpg">
+          </div>
+          <div class="p-5 flex flex-col gap-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-sm text-secondary">Web Applications</span>
+              <span class="px-2 py-0.5 rounded bg-surface-container-high font-label text-label-sm text-on-surface-variant">Intermediate</span>
+            </div>
+            <h2 class="font-title text-title-lg text-on-surface">Expense Tracker</h2>
+            <p class="font-body text-body-md text-on-surface-variant">Multi-currency ledger with recurring budget rules, CSV import, and PostgreSQL persistence.</p>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high border border-outline-variant font-label text-label-md text-on-surface-variant">React</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high border border-outline-variant font-label text-label-md text-on-surface-variant">Node.js</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high border border-outline-variant font-label text-label-md text-on-surface-variant">PostgreSQL</span>
+            </div>
+          </div>
+        </div>
+        <footer class="px-5 pb-5 pt-2 flex items-center justify-between gap-3">
+          <span class="font-mono text-mono-sm text-outline tabular-nums">Nov 12, 2026</span>
+          <a href="../project-details/ProjectDetails.html" class="px-4 py-2 rounded bg-primary-container text-on-primary-container font-label text-label-md hover:bg-inverse-primary transition-colors duration-state-change">View Details</a>
+        </footer>
+      </article>
+
+      <!-- Card 5 -->
+      <article class="h-full flex flex-col justify-between rounded-md bg-surface-container border border-outline-variant overflow-hidden hover:border-outline transition-colors duration-state-change">
+        <div>
+          <div class="aspect-video w-full bg-surface-container-lowest overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDCgEeMKF9DkE7Dv55mfMtXUAyo_wh4646I21-tAmX7Y1Xz5AcHXFrYF4h7Ru46iiYN9aCZQmfGDS3fPr70s1U88hZ_XF7fnAqyJl76vLSpklZ8ydnumHVBNWL9Q7rBnJ7UdWEfDnkKlE1gY6VFD77kfid05qif37EX28LnYts2W-TZIioeLUnizzCRTZ_uj4oVsALc8HAP96zOJKHx08V-EnKzUlQVkX1c7MdZuk6vVboYC5UoNiHOMlnUiQA" alt="Personal Music Player" class="w-full h-full object-cover" data-stitch-original-src="920a4cb7c9763169===../../images/thumb_music_player.jpg">
+          </div>
+          <div class="p-5 flex flex-col gap-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-sm text-secondary">Frontend Development</span>
+              <span class="px-2 py-0.5 rounded bg-surface-container-high font-label text-label-sm text-on-surface-variant">Beginner</span>
+            </div>
+            <h2 class="font-title text-title-lg text-on-surface">Personal Music Player</h2>
+            <p class="font-body text-body-md text-on-surface-variant">Zero-dependency Web Audio API player with live canvas frequency visualizer and keyboard shortcuts.</p>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high border border-outline-variant font-label text-label-md text-on-surface-variant">JavaScript</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high border border-outline-variant font-label text-label-md text-on-surface-variant">HTML</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high border border-outline-variant font-label text-label-md text-on-surface-variant">CSS</span>
+            </div>
+          </div>
+        </div>
+        <footer class="px-5 pb-5 pt-2 flex items-center justify-between gap-3">
+          <span class="font-mono text-mono-sm text-outline tabular-nums">Nov 05, 2026</span>
+          <a href="../project-details/ProjectDetails.html" class="px-4 py-2 rounded bg-primary-container text-on-primary-container font-label text-label-md hover:bg-inverse-primary transition-colors duration-state-change">View Details</a>
+        </footer>
+      </article>
+
+      <!-- Card 6 -->
+      <article class="h-full flex flex-col justify-between rounded-md bg-surface-container border border-outline-variant overflow-hidden hover:border-outline transition-colors duration-state-change">
+        <div>
+          <div class="aspect-video w-full bg-surface-container-lowest overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCFrngnaxZ8PDxwYM0dXcEgtNgz6bAnWHfAaKVZEOM0rN3Kk7ou9cCZnoICO3FfZl40mgqixYbv76DHqiZU_Pw1NjBAI1B9bHI8BW_VFu4YikBukt7RKJfWt1Ts-qoLhWvHdevvJihCvs9jEDqTmzWTShTo_1xp-AuQ4rw5fN8vxZaaGSDDMuRxFt-O2xGLoY0MbhRvdNyhooAfmfeqTuyD-ZT5fqSzBoq6MiGdGs2W4lb6CVfxB66qffCIFg" alt="Weather Application" class="w-full h-full object-cover" data-stitch-original-src="22e773c9b87d323a===../../images/thumb_weather_app.jpg">
+          </div>
+          <div class="p-5 flex flex-col gap-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-sm text-secondary">Web Applications</span>
+              <span class="px-2 py-0.5 rounded bg-surface-container-high font-label text-label-sm text-on-surface-variant">Beginner</span>
+            </div>
+            <h2 class="font-title text-title-lg text-on-surface">Weather Application</h2>
+            <p class="font-body text-body-md text-on-surface-variant">Geolocation forecast client with hourly SVG temperature curves, air quality index, and offline cache.</p>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high border border-outline-variant font-label text-label-md text-on-surface-variant">React</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high border border-outline-variant font-label text-label-md text-on-surface-variant">REST API</span>
+            </div>
+          </div>
+        </div>
+        <footer class="px-5 pb-5 pt-2 flex items-center justify-between gap-3">
+          <span class="font-mono text-mono-sm text-outline tabular-nums">Oct 29, 2026</span>
+          <a href="../project-details/ProjectDetails.html" class="px-4 py-2 rounded bg-primary-container text-on-primary-container font-label text-label-md hover:bg-inverse-primary transition-colors duration-state-change">View Details</a>
+        </footer>
+      </article>
+    </section>
+
+    <!-- Empty State -->
+    <section id="view-empty" class="hidden rounded-lg bg-surface-container border border-outline-variant p-12 text-center">
+      <div class="w-12 h-12 rounded-full bg-surface-container-high border border-outline-variant flex items-center justify-center mx-auto mb-4 text-outline">
+        <span class="material-symbols-outlined" aria-hidden="true">search_off</span>
+      </div>
+      <h2 class="font-headline text-headline-md text-on-surface mb-2">No matching projects found</h2>
+      <p class="font-body text-body-md text-on-surface-variant max-w-md mx-auto mb-6">
+        Try clearing one of your technology or difficulty filters, or search with a broader keyword like &#34;React&#34; or &#34;Python&#34;.
+      </p>
+      <button type="button" onclick="setViewState(&#39;grid&#39;)" class="px-5 py-2.5 rounded bg-primary-container text-on-primary-container font-label text-label-lg hover:bg-inverse-primary cursor-pointer">Reset All Filters</button>
+    </section>
+
+    <!-- Loading Skeleton State -->
+    <section id="view-loading" class="hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="rounded-md bg-surface-container border border-outline-variant overflow-hidden">
+        <div class="aspect-video w-full bg-surface-container-high"></div>
+        <div class="p-5 flex flex-col gap-3">
+          <div class="h-3 w-24 rounded bg-surface-container-high"></div>
+          <div class="h-5 w-48 rounded bg-surface-container-highest"></div>
+          <div class="h-4 w-full rounded bg-surface-container-high"></div>
+          <div class="h-4 w-3/4 rounded bg-surface-container-high"></div>
+        </div>
+      </div>
+      <div class="rounded-md bg-surface-container border border-outline-variant overflow-hidden">
+        <div class="aspect-video w-full bg-surface-container-high"></div>
+        <div class="p-5 flex flex-col gap-3">
+          <div class="h-3 w-24 rounded bg-surface-container-high"></div>
+          <div class="h-5 w-44 rounded bg-surface-container-highest"></div>
+          <div class="h-4 w-full rounded bg-surface-container-high"></div>
+          <div class="h-4 w-2/3 rounded bg-surface-container-high"></div>
+        </div>
+      </div>
+      <div class="rounded-md bg-surface-container border border-outline-variant overflow-hidden">
+        <div class="aspect-video w-full bg-surface-container-high"></div>
+        <div class="p-5 flex flex-col gap-3">
+          <div class="h-3 w-24 rounded bg-surface-container-high"></div>
+          <div class="h-5 w-52 rounded bg-surface-container-highest"></div>
+          <div class="h-4 w-full rounded bg-surface-container-high"></div>
+          <div class="h-4 w-4/5 rounded bg-surface-container-high"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pagination -->
+    <nav aria-label="Pagination" class="pt-12 flex items-center justify-between border-t border-outline-variant mt-12">
+      <p class="font-body text-body-sm text-outline tabular-nums">Showing 1–6 of 64 projects</p>
+      <div class="flex items-center gap-1.5">
+        <button type="button" disabled class="px-3 py-2 rounded bg-surface-container-low border border-outline-variant text-outline font-label text-label-md cursor-not-allowed">Previous</button>
+        <button type="button" aria-current="page" class="w-9 h-9 rounded bg-primary-container text-on-primary-container font-mono text-mono-sm">1</button>
+        <button type="button" class="w-9 h-9 rounded bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface font-mono text-mono-sm cursor-pointer">2</button>
+        <button type="button" class="w-9 h-9 rounded bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface font-mono text-mono-sm cursor-pointer">3</button>
+        <button type="button" class="px-3 py-2 rounded bg-surface-container border border-outline-variant text-on-surface hover:border-outline font-label text-label-md cursor-pointer">Next</button>
+      </div>
+    </nav>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-outline-variant bg-surface-container-lowest">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-12">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-outline-variant">
+        <div class="md:col-span-5 flex flex-col gap-3">
+          <div class="flex items-center gap-3">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBXGMgxOXW2gn_nvc-gy-2QxdsgiXUrp-dDX5rbEJazaKuL6RUsdDJae1YYaQkHFuG9TlIdaTxwP5MA41MHEkg3t7wt_EyvTQO-InSpvTEJJRJBhBVsjptIQem4eY-nt0NfcITIATmXChrKDzsNPNT9q17FxMwe9ntRRNeKxywKo5QGfeepHnUFBVOZe3wzF-1AnTlp49zbTFneilMcfWq0dZ7xaOuN6e55_XS6jjrBGghxSIezmm-Zxw" alt="CodeVault logo" class="w-8 h-8 rounded object-cover border border-outline-variant" data-stitch-original-src="4acb9ed8952e7bce===../../images/creator_avatar.jpg">
+            <span class="font-headline text-headline-sm text-on-surface">CodeVault</span>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant max-w-sm">
+            Official project library and source code distribution hub for the CodeVault YouTube channel. Free to explore, download, and learn from.
+          </p>
+        </div>
+        <div class="md:col-span-2 flex flex-col gap-2">
+          <h3 class="font-label text-label-md text-on-surface">Navigation</h3>
+          <a href="../home/Home.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">Home</a>
+          <a href="../explore-projects/ExploreProjects.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">Projects</a>
+          <a href="../playlists/Playlists.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">Playlists</a>
+          <a href="../home/Home.html#about" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">About</a>
+        </div>
+        <div class="md:col-span-3 flex flex-col gap-2">
+          <h3 class="font-label text-label-md text-on-surface">Categories</h3>
+          <a href="../explore-projects/ExploreProjects.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">AI &amp; Machine Learning</a>
+          <a href="../explore-projects/ExploreProjects.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">Full-Stack Development</a>
+          <a href="../explore-projects/ExploreProjects.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">Frontend Development</a>
+          <a href="../explore-projects/ExploreProjects.html" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">Developer Tools</a>
+        </div>
+        <div class="md:col-span-2 flex flex-col gap-2">
+          <h3 class="font-label text-label-md text-on-surface">Connect</h3>
+          <a href="../home/Home.html#youtube-channel" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">YouTube</a>
+          <a href="#github" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">GitHub</a>
+          <a href="mailto:hello@codevault.dev" class="font-body text-body-md text-on-surface-variant hover:text-on-surface">hello@codevault.dev</a>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="font-body text-body-sm text-outline">© 2026 CodeVault. All rights reserved.</p>
+        <p class="font-mono text-mono-sm text-outline">No account required • MIT Open Source</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function setViewState(mode) {
+      document.getElementById('view-grid').classList.toggle('hidden', mode !== 'grid');
+      document.getElementById('view-empty').classList.toggle('hidden', mode !== 'empty');
+      document.getElementById('view-loading').classList.toggle('hidden', mode !== 'loading');
+    }
+  </script>
+
+
+</body></html>

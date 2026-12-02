@@ -1,0 +1,244 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Settings — CodeVault Studio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="946fd84be1366c38===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#D2BBFF',
+        'on-primary': '#3F008E',
+        'primary-container': '#7C3AED',
+        'on-primary-container': '#EDE0FF',
+        'secondary': '#ADC6FF',
+        'on-secondary': '#002E6A',
+        'secondary-container': '#0566D9',
+        'on-secondary-container': '#E6ECFF',
+        'tertiary': '#FFB784',
+        'on-tertiary': '#4F2500',
+        'tertiary-container': '#A15100',
+        'on-tertiary-container': '#FFE0CD',
+        'success': '#4ADE80',
+        'on-success': '#052E16',
+        'success-container': '#14532D',
+        'on-success-container': '#DCFCE7',
+        'warning': '#FBBF24',
+        'on-warning': '#451A03',
+        'warning-container': '#78350F',
+        'on-warning-container': '#FEF3C7',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#111318',
+        'on-background': '#E2E2E9',
+        'surface': '#111318',
+        'surface-dim': '#111318',
+        'surface-bright': '#37393F',
+        'surface-container-lowest': '#0C0E13',
+        'surface-container-low': '#1A1B21',
+        'surface-container': '#1E2025',
+        'surface-container-high': '#282A2F',
+        'surface-container-highest': '#33353A',
+        'on-surface': '#E2E2E9',
+        'surface-variant': '#4A4455',
+        'on-surface-variant': '#CCC3D8',
+        'outline': '#958DA1',
+        'outline-variant': '#4A4455',
+        'inverse-surface': '#E2E2E9',
+        'inverse-on-surface': '#2E3036',
+        'inverse-primary': '#732EE4',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=Red+Hat+Mono:wght@400;500&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex">
+
+  <!-- Private Admin Sidebar -->
+  <aside class="hidden lg:flex flex-col justify-between w-64 shrink-0 min-h-screen bg-surface-container-low border-r border-outline-variant p-4">
+    <div class="flex flex-col gap-6">
+      <div class="flex items-center gap-3 px-2 py-1">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBXGMgxOXW2gn_nvc-gy-2QxdsgiXUrp-dDX5rbEJazaKuL6RUsdDJae1YYaQkHFuG9TlIdaTxwP5MA41MHEkg3t7wt_EyvTQO-InSpvTEJJRJBhBVsjptIQem4eY-nt0NfcITIATmXChrKDzsNPNT9q17FxMwe9ntRRNeKxywKo5QGfeepHnUFBVOZe3wzF-1AnTlp49zbTFneilMcfWq0dZ7xaOuN6e55_XS6jjrBGghxSIezmm-Zxw" alt="CodeVault" class="w-8 h-8 rounded object-cover border border-outline-variant" data-stitch-original-src="4acb9ed8952e7bce===../../images/creator_avatar.jpg">
+        <div>
+          <p class="font-headline text-title-md text-on-surface leading-tight">CodeVault</p>
+          <p class="font-mono text-mono-sm text-primary">Admin Studio</p>
+        </div>
+      </div>
+
+      <nav aria-label="Admin Navigation" class="flex flex-col gap-1">
+        <a href="../admin-overview/AdminOverview.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+          <span>Overview</span>
+        </a>
+        <a href="../admin-projects/AdminProjects.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">folder_code</span>
+          <span>Projects</span>
+        </a>
+        <a href="../admin-add-project/AdminAddProject.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_box</span>
+          <span>Add Project</span>
+        </a>
+        <a href="../admin-playlists/AdminPlaylists.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">playlist_play</span>
+          <span>Playlists</span>
+        </a>
+        <a href="../admin-categories/AdminCategories.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">category</span>
+          <span>Categories</span>
+        </a>
+        <a href="../admin-files/AdminFiles.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">folder_zip</span>
+          <span>File Manager</span>
+        </a>
+        <a href="../admin-settings/AdminSettings.html" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded bg-surface-container-high text-primary font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">settings</span>
+          <span>Website Settings</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="pt-4 border-t border-outline-variant flex flex-col gap-2">
+      <a href="../home/Home.html" class="flex items-center gap-2.5 px-3 py-2 rounded bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+        <span>View Public Site</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- Main Workspace -->
+  <div class="flex-1 flex flex-col min-w-0">
+    <header class="h-16 px-gutter-md lg:px-8 border-b border-outline-variant bg-surface flex items-center justify-between gap-4">
+      <h1 class="font-headline text-headline-sm text-on-surface">Website Settings</h1>
+      <button type="button" class="px-4 py-2 rounded bg-primary-container text-on-primary-container font-label text-label-md hover:bg-inverse-primary cursor-pointer">Save Settings</button>
+    </header>
+
+    <main class="flex-1 p-gutter-md lg:p-8 max-w-4xl w-full flex flex-col gap-8">
+      <!-- Brand Identity -->
+      <section class="p-6 rounded-md bg-surface-container border border-outline-variant flex flex-col gap-5">
+        <h2 class="font-headline text-headline-sm text-on-surface">Brand Identity</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-on-surface">Website Brand Name</span>
+            <input type="text" value="CodeVault" class="w-full px-3.5 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md">
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-on-surface">Contact Email</span>
+            <input type="email" value="hello@codevault.dev" class="w-full px-3.5 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md">
+          </label>
+        </div>
+        <div class="flex items-center gap-4">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBXGMgxOXW2gn_nvc-gy-2QxdsgiXUrp-dDX5rbEJazaKuL6RUsdDJae1YYaQkHFuG9TlIdaTxwP5MA41MHEkg3t7wt_EyvTQO-InSpvTEJJRJBhBVsjptIQem4eY-nt0NfcITIATmXChrKDzsNPNT9q17FxMwe9ntRRNeKxywKo5QGfeepHnUFBVOZe3wzF-1AnTlp49zbTFneilMcfWq0dZ7xaOuN6e55_XS6jjrBGghxSIezmm-Zxw" alt="Brand Logo" class="w-14 h-14 rounded-md object-cover border border-outline-variant" data-stitch-original-src="4acb9ed8952e7bce===../../images/creator_avatar.jpg">
+          <div class="flex gap-2">
+            <button type="button" class="px-4 py-2 rounded bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-md hover:border-outline cursor-pointer">Change Logo</button>
+            <button type="button" class="px-4 py-2 rounded bg-surface-container-lowest border border-outline-variant text-on-surface-variant font-label text-label-md hover:text-on-surface cursor-pointer">Upload Favicon</button>
+          </div>
+        </div>
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-on-surface">Website Description</span>
+          <textarea rows="3" class="w-full px-3.5 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md">Official project library and source code distribution hub for the CodeVault YouTube channel.</textarea>
+        </label>
+      </section>
+
+      <!-- Channel & Social Links -->
+      <section class="p-6 rounded-md bg-surface-container border border-outline-variant flex flex-col gap-5">
+        <h2 class="font-headline text-headline-sm text-on-surface">YouTube &amp; Social URLs</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-on-surface">YouTube Channel URL</span>
+            <input type="url" value="https://youtube.com/@codevault" class="w-full px-3.5 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md">
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-on-surface">GitHub Organization URL</span>
+            <input type="url" value="https://github.com/codevault" class="w-full px-3.5 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md">
+          </label>
+        </div>
+      </section>
+
+      <!-- SEO Defaults -->
+      <section class="p-6 rounded-md bg-surface-container border border-outline-variant flex flex-col gap-5">
+        <h2 class="font-headline text-headline-sm text-on-surface">SEO Defaults</h2>
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-on-surface">Default Meta Title Suffix</span>
+          <input type="text" value="— CodeVault Source Code Library" class="w-full px-3.5 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md">
+        </label>
+        <label class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md text-on-surface">Default Meta Description</span>
+          <textarea rows="2" class="w-full px-3.5 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md">Download complete source code, installation guides, and starter templates from CodeVault YouTube tutorials.</textarea>
+        </label>
+      </section>
+    </main>
+  </div>
+
+
+</body></html>

@@ -1,0 +1,286 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Playlists — CodeVault</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="946fd84be1366c38===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#D2BBFF',
+        'on-primary': '#3F008E',
+        'primary-container': '#7C3AED',
+        'on-primary-container': '#EDE0FF',
+        'secondary': '#ADC6FF',
+        'on-secondary': '#002E6A',
+        'secondary-container': '#0566D9',
+        'on-secondary-container': '#E6ECFF',
+        'tertiary': '#FFB784',
+        'on-tertiary': '#4F2500',
+        'tertiary-container': '#A15100',
+        'on-tertiary-container': '#FFE0CD',
+        'success': '#4ADE80',
+        'on-success': '#052E16',
+        'success-container': '#14532D',
+        'on-success-container': '#DCFCE7',
+        'warning': '#FBBF24',
+        'on-warning': '#451A03',
+        'warning-container': '#78350F',
+        'on-warning-container': '#FEF3C7',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#111318',
+        'on-background': '#E2E2E9',
+        'surface': '#111318',
+        'surface-dim': '#111318',
+        'surface-bright': '#37393F',
+        'surface-container-lowest': '#0C0E13',
+        'surface-container-low': '#1A1B21',
+        'surface-container': '#1E2025',
+        'surface-container-high': '#282A2F',
+        'surface-container-highest': '#33353A',
+        'on-surface': '#E2E2E9',
+        'surface-variant': '#4A4455',
+        'on-surface-variant': '#CCC3D8',
+        'outline': '#958DA1',
+        'outline-variant': '#4A4455',
+        'inverse-surface': '#E2E2E9',
+        'inverse-on-surface': '#2E3036',
+        'inverse-primary': '#732EE4',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=Red+Hat+Mono:wght@400;500&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Global Sticky Navigation -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+      <a href="../home/Home.html" class="flex items-center gap-3 shrink-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBXGMgxOXW2gn_nvc-gy-2QxdsgiXUrp-dDX5rbEJazaKuL6RUsdDJae1YYaQkHFuG9TlIdaTxwP5MA41MHEkg3t7wt_EyvTQO-InSpvTEJJRJBhBVsjptIQem4eY-nt0NfcITIATmXChrKDzsNPNT9q17FxMwe9ntRRNeKxywKo5QGfeepHnUFBVOZe3wzF-1AnTlp49zbTFneilMcfWq0dZ7xaOuN6e55_XS6jjrBGghxSIezmm-Zxw" alt="CodeVault logo" class="w-9 h-9 rounded object-cover border border-outline-variant" data-stitch-original-src="4acb9ed8952e7bce===../../images/creator_avatar.jpg">
+        <span class="font-headline text-headline-sm text-on-surface">CodeVault</span>
+      </a>
+      <nav aria-label="Primary" class="hidden lg:flex items-center gap-1">
+        <a href="../home/Home.html" class="px-3.5 py-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">Home</a>
+        <a href="../explore-projects/ExploreProjects.html" class="px-3.5 py-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">Projects</a>
+        <a href="../playlists/Playlists.html" aria-current="page" class="px-3.5 py-2 rounded bg-surface-container-high text-primary font-label text-label-lg">Playlists</a>
+        <a href="../explore-projects/ExploreProjects.html" class="px-3.5 py-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">Categories</a>
+        <a href="../home/Home.html#about" class="px-3.5 py-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">About</a>
+      </nav>
+      <div class="flex items-center gap-2.5 shrink-0">
+        <a href="../explore-projects/ExploreProjects.html" aria-label="Search projects" class="inline-flex items-center justify-center w-9 h-9 rounded bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+        </a>
+        <a href="../home/Home.html#youtube-channel" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-md hover:border-outline transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">play_circle</span>
+          <span>YouTube</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md lg:px-page-margin py-12 flex flex-col gap-10">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-8 border-b border-outline-variant">
+      <div>
+        <h1 class="font-display text-display-md-mobile lg:text-display-md text-on-surface">Project Playlists</h1>
+        <p class="font-body text-body-lg text-on-surface-variant mt-2 max-w-prose">
+          Curated multi-episode collections grouped by stack and architecture pattern so you can follow a complete learning track.
+        </p>
+      </div>
+      <span class="px-3 py-1.5 rounded-full bg-surface-container border border-outline-variant font-mono text-mono-sm text-on-surface-variant tabular-nums self-start md:self-auto">6 curated playlists</span>
+    </div>
+
+    <!-- Playlists Grid -->
+    <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+      <article class="h-full flex flex-col justify-between rounded-md bg-surface-container border border-outline-variant overflow-hidden hover:border-outline transition-colors duration-state-change">
+        <div>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBm8TrhFvgzI26CntrqOpxhUb_auAbAsgd9Y-14S1JhgfbnNDDpU2jInaY6MWHv0XHLM3XCAEnoU1Zyir6cmvU3SvKdE5Lqw6sJ7f3h-dLblp-o6-QRgt3Ir4d5glr-4hXbP7Yz4DLsy7VnOUYpdgmPvk28XAUSOFxFAO-rXSDU-2UJerau8oTkYKldyaVYxH24-xoyKCyFztS1uPpswCAtoxsRLeVO7Hr5tQPBRjyRltzDRp_09evmGW54cIo4U_s" alt="AI and Machine Learning Projects" class="w-full aspect-video object-cover" data-stitch-original-src="80908780eec35764===../../images/thumb_ai_video_clipper.jpg">
+          <div class="p-5 flex flex-col gap-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-sm text-primary">AI &amp; ML</span>
+              <span class="font-mono text-mono-sm text-outline tabular-nums">12 projects</span>
+            </div>
+            <h2 class="font-title text-title-lg text-on-surface">AI &amp; Machine Learning Projects</h2>
+            <p class="font-body text-body-md text-on-surface-variant">Build Whisper transcribers, local RAG chatbots, and automated media tools with Python and FastAPI.</p>
+          </div>
+        </div>
+        <footer class="px-5 pb-5 pt-2 flex items-center justify-between gap-3">
+          <span class="font-mono text-mono-sm text-outline">Python • FastAPI</span>
+          <a href="../explore-projects/ExploreProjects.html" class="px-4 py-2 rounded bg-primary-container text-on-primary-container font-label text-label-md hover:bg-inverse-primary transition-colors duration-state-change">Explore Playlist</a>
+        </footer>
+      </article>
+
+      <article class="h-full flex flex-col justify-between rounded-md bg-surface-container border border-outline-variant overflow-hidden hover:border-outline transition-colors duration-state-change">
+        <div>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDJTIUzli3QKWXXZFOWFsL9sGNuoiaIiLx0Fx4L3HDUkXGx66F36BrN9TccFzS51UAJl1qAOV6e1INnEXO3wSuTM7YzFMSypsDuD53I41lYfJo2pih1WvAtlTohDsv7F3Wn12YFRTbSGur-nOzHpOplUsIKYtQOodICiM-t4NN9y7w_2eIXGZ0U6QdeTqu8JQygwSlE9FUQn2ZSWrWjUxGlmA2LJbrzRicPjTKYNCqQRoeaXEkLCkC2OvO-01DmHbJr7Q" alt="React Projects" class="w-full aspect-video object-cover" data-stitch-original-src="db1e8ea7c7ab1407===../../images/thumb_portfolio_builder.jpg">
+          <div class="p-5 flex flex-col gap-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-sm text-secondary">Frontend</span>
+              <span class="font-mono text-mono-sm text-outline tabular-nums">16 projects</span>
+            </div>
+            <h2 class="font-title text-title-lg text-on-surface">React Projects</h2>
+            <p class="font-body text-body-md text-on-surface-variant">Interactive UI systems, custom hooks, drag-and-drop builders, and real-time state patterns.</p>
+          </div>
+        </div>
+        <footer class="px-5 pb-5 pt-2 flex items-center justify-between gap-3">
+          <span class="font-mono text-mono-sm text-outline">React • TypeScript</span>
+          <a href="../explore-projects/ExploreProjects.html" class="px-4 py-2 rounded bg-primary-container text-on-primary-container font-label text-label-md hover:bg-inverse-primary transition-colors duration-state-change">Explore Playlist</a>
+        </footer>
+      </article>
+
+      <article class="h-full flex flex-col justify-between rounded-md bg-surface-container border border-outline-variant overflow-hidden hover:border-outline transition-colors duration-state-change">
+        <div>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDACAzOFvKzSifL7AgrfoJSEp6RZjxG3VDCTzepfosLUAYc6v5kEryTEWBaC1sS7z-Km1Ysr99HbqKKM8NuTUin-PbNAsJuEOyOUocNbgeVmzq9mSzLmIbGO8Ksxkidz1w0jXQDArMKAlhusOFE2ZuCY_fmW_-yhJEO5U6ebaBoOAHr59WnsA3W2ssKMc4XJ-46lzJJyTNfK13FtSo9ZMX9PU6_p7552qlOEpynUFMbsq4JvfsunEo_UNtHosWPzYU" alt="Full-Stack Projects" class="w-full aspect-video object-cover" data-stitch-original-src="7bb54b00c6114a67===../../images/thumb_expense_tracker.jpg">
+          <div class="p-5 flex flex-col gap-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-sm text-secondary">Full-Stack</span>
+              <span class="font-mono text-mono-sm text-outline tabular-nums">10 projects</span>
+            </div>
+            <h2 class="font-title text-title-lg text-on-surface">Full-Stack Projects</h2>
+            <p class="font-body text-body-md text-on-surface-variant">End-to-end applications featuring PostgreSQL schemas, REST APIs, and authentication.</p>
+          </div>
+        </div>
+        <footer class="px-5 pb-5 pt-2 flex items-center justify-between gap-3">
+          <span class="font-mono text-mono-sm text-outline">Next.js • PostgreSQL</span>
+          <a href="../explore-projects/ExploreProjects.html" class="px-4 py-2 rounded bg-primary-container text-on-primary-container font-label text-label-md hover:bg-inverse-primary transition-colors duration-state-change">Explore Playlist</a>
+        </footer>
+      </article>
+
+      <article class="h-full flex flex-col justify-between rounded-md bg-surface-container border border-outline-variant overflow-hidden hover:border-outline transition-colors duration-state-change">
+        <div>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDCgEeMKF9DkE7Dv55mfMtXUAyo_wh4646I21-tAmX7Y1Xz5AcHXFrYF4h7Ru46iiYN9aCZQmfGDS3fPr70s1U88hZ_XF7fnAqyJl76vLSpklZ8ydnumHVBNWL9Q7rBnJ7UdWEfDnkKlE1gY6VFD77kfid05qif37EX28LnYts2W-TZIioeLUnizzCRTZ_uj4oVsALc8HAP96zOJKHx08V-EnKzUlQVkX1c7MdZuk6vVboYC5UoNiHOMlnUiQA" alt="JavaScript Projects" class="w-full aspect-video object-cover" data-stitch-original-src="920a4cb7c9763169===../../images/thumb_music_player.jpg">
+          <div class="p-5 flex flex-col gap-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-sm text-secondary">Core Web</span>
+              <span class="font-mono text-mono-sm text-outline tabular-nums">14 projects</span>
+            </div>
+            <h2 class="font-title text-title-lg text-on-surface">JavaScript Projects</h2>
+            <p class="font-body text-body-md text-on-surface-variant">Browser-native builds using Web Audio, Canvas 2D, and local storage without heavy frameworks.</p>
+          </div>
+        </div>
+        <footer class="px-5 pb-5 pt-2 flex items-center justify-between gap-3">
+          <span class="font-mono text-mono-sm text-outline">JavaScript • DOM</span>
+          <a href="../explore-projects/ExploreProjects.html" class="px-4 py-2 rounded bg-primary-container text-on-primary-container font-label text-label-md hover:bg-inverse-primary transition-colors duration-state-change">Explore Playlist</a>
+        </footer>
+      </article>
+
+      <article class="h-full flex flex-col justify-between rounded-md bg-surface-container border border-outline-variant overflow-hidden hover:border-outline transition-colors duration-state-change">
+        <div>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBsW16EroLGwdNpBy8zJLhk9LW75hbwXCozDBGrPqbZ1R3eZlx2TpZXjJ9z3qbmLPVmFHsm_c-VMVQZhBZc_c8WYHAIOi0CLxV_OOiIzJcMbfxd3JVsyuH0VSYlsELe2VyAO16vmpSK9SPFUAF4AoYhKZB09-I2hsdXccMF9rlP7w4x3zS0zPa2XdMUoX2zHwxGqCj2Tya5qbh5cNKdPfZ8XxnWz-MnzxrbuUCLbgu-LmxEmWpxaJTzSYs" alt="Python Projects" class="w-full aspect-video object-cover" data-stitch-original-src="5a4d18171966b2fa===../../images/thumb_ai_chatbot.jpg">
+          <div class="p-5 flex flex-col gap-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-sm text-primary">Backend</span>
+              <span class="font-mono text-mono-sm text-outline tabular-nums">9 projects</span>
+            </div>
+            <h2 class="font-title text-title-lg text-on-surface">Python Projects</h2>
+            <p class="font-body text-body-md text-on-surface-variant">Automation scripts, FastAPI microservices, CLI utilities, and data processing pipelines.</p>
+          </div>
+        </div>
+        <footer class="px-5 pb-5 pt-2 flex items-center justify-between gap-3">
+          <span class="font-mono text-mono-sm text-outline">Python • CLI</span>
+          <a href="../explore-projects/ExploreProjects.html" class="px-4 py-2 rounded bg-primary-container text-on-primary-container font-label text-label-md hover:bg-inverse-primary transition-colors duration-state-change">Explore Playlist</a>
+        </footer>
+      </article>
+
+      <article class="h-full flex flex-col justify-between rounded-md bg-surface-container border border-outline-variant overflow-hidden hover:border-outline transition-colors duration-state-change">
+        <div>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCFrngnaxZ8PDxwYM0dXcEgtNgz6bAnWHfAaKVZEOM0rN3Kk7ou9cCZnoICO3FfZl40mgqixYbv76DHqiZU_Pw1NjBAI1B9bHI8BW_VFu4YikBukt7RKJfWt1Ts-qoLhWvHdevvJihCvs9jEDqTmzWTShTo_1xp-AuQ4rw5fN8vxZaaGSDDMuRxFt-O2xGLoY0MbhRvdNyhooAfmfeqTuyD-ZT5fqSzBoq6MiGdGs2W4lb6CVfxB66qffCIFg" alt="HTML and CSS Projects" class="w-full aspect-video object-cover" data-stitch-original-src="22e773c9b87d323a===../../images/thumb_weather_app.jpg">
+          <div class="p-5 flex flex-col gap-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-sm text-secondary">UI Craft</span>
+              <span class="font-mono text-mono-sm text-outline tabular-nums">11 projects</span>
+            </div>
+            <h2 class="font-title text-title-lg text-on-surface">HTML &amp; CSS Projects</h2>
+            <p class="font-body text-body-md text-on-surface-variant">Responsive layouts, accessible components, and modern CSS Grid patterns from scratch.</p>
+          </div>
+        </div>
+        <footer class="px-5 pb-5 pt-2 flex items-center justify-between gap-3">
+          <span class="font-mono text-mono-sm text-outline">HTML5 • CSS Grid</span>
+          <a href="../explore-projects/ExploreProjects.html" class="px-4 py-2 rounded bg-primary-container text-on-primary-container font-label text-label-md hover:bg-inverse-primary transition-colors duration-state-change">Explore Playlist</a>
+        </footer>
+      </article>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-outline-variant bg-surface-container-lowest">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="font-body text-body-sm text-outline">© 2026 CodeVault. All rights reserved.</p>
+      <p class="font-mono text-mono-sm text-outline">No account required • MIT Open Source</p>
+    </div>
+  </footer>
+
+
+</body></html>

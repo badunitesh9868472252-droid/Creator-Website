@@ -1,0 +1,594 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Non-PII public profile and role metadata for an authenticated CodeNCraft account.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "photoURL": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "role": {
+          "type": "string",
+          "enum": ["admin", "user"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "displayName", "role", "createdAt", "updatedAt"]
+    },
+    "UserPrivateInfo": {
+      "title": "UserPrivateInfo",
+      "description": "Isolated PII document storing the authenticated user's email address.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "minLength": 3,
+          "maxLength": 254
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "email", "createdAt", "updatedAt"]
+    },
+    "SavedProject": {
+      "title": "SavedProject",
+      "description": "Bookmark linking a user to a published CodeNCraft project.",
+      "type": "object",
+      "properties": {
+        "projectId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "userId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "slug": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160,
+          "pattern": "^[a-z0-9\\-]+$"
+        },
+        "savedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["projectId", "userId", "title", "slug", "savedAt"]
+    },
+    "AdminRole": {
+      "title": "AdminRole",
+      "description": "Trusted allowlist document granting Admin Studio privileges.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "grantedBy": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "grantedBy", "createdAt"]
+    },
+    "Project": {
+      "title": "Project",
+      "description": "Open-source project showcased in the CodeNCraft library.",
+      "type": "object",
+      "properties": {
+        "slug": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160,
+          "pattern": "^[a-z0-9\\-]+$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "shortDescription": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 400
+        },
+        "detailedDescription": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8000
+        },
+        "categorySlug": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "categoryName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "difficulty": {
+          "type": "string",
+          "enum": ["Beginner", "Intermediate", "Advanced"]
+        },
+        "projectType": {
+          "type": "string",
+          "enum": ["Web App", "CLI Tool", "API Service", "Starter Kit"]
+        },
+        "technologies": {
+          "type": "array"
+        },
+        "thumbnailUrl": {
+          "type": "string",
+          "maxLength": 500000
+        },
+        "galleryImages": {
+          "type": "array"
+        },
+        "youtubeUrl": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "youtubeTitle": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "youtubeDuration": {
+          "type": "string",
+          "maxLength": 32
+        },
+        "youtubeViews": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "youtubeSummary": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "githubUrl": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "liveDemoUrl": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "zipFileName": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "archiveSize": {
+          "type": "string",
+          "maxLength": 32
+        },
+        "version": {
+          "type": "string",
+          "maxLength": 32
+        },
+        "license": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "downloads": {
+          "type": "number"
+        },
+        "publishedDate": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "status": {
+          "type": "string",
+          "enum": ["Published", "Draft"]
+        },
+        "featured": {
+          "type": "boolean"
+        },
+        "requirements": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "features": {
+          "type": "array"
+        },
+        "installSteps": {
+          "type": "array"
+        },
+        "authorId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "slug",
+        "title",
+        "shortDescription",
+        "detailedDescription",
+        "categorySlug",
+        "categoryName",
+        "difficulty",
+        "projectType",
+        "technologies",
+        "thumbnailUrl",
+        "galleryImages",
+        "youtubeUrl",
+        "youtubeTitle",
+        "youtubeDuration",
+        "youtubeViews",
+        "youtubeSummary",
+        "githubUrl",
+        "liveDemoUrl",
+        "zipFileName",
+        "archiveSize",
+        "version",
+        "license",
+        "downloads",
+        "publishedDate",
+        "status",
+        "featured",
+        "requirements",
+        "features",
+        "installSteps",
+        "authorId",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Playlist": {
+      "title": "Playlist",
+      "description": "Curated multi-episode series of projects.",
+      "type": "object",
+      "properties": {
+        "slug": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "badge": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 600
+        },
+        "stackLabel": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "coverUrl": {
+          "type": "string",
+          "maxLength": 500000
+        },
+        "updatedLabel": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "projectIds": {
+          "type": "array"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "slug",
+        "title",
+        "badge",
+        "description",
+        "stackLabel",
+        "coverUrl",
+        "updatedLabel",
+        "projectIds",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Category": {
+      "title": "Category",
+      "description": "Domain category for organizing CodeNCraft projects.",
+      "type": "object",
+      "properties": {
+        "slug": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "icon": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "accentColor": {
+          "type": "string",
+          "enum": ["primary", "secondary", "success"]
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 400
+        },
+        "baseCount": {
+          "type": "number"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "slug",
+        "name",
+        "icon",
+        "accentColor",
+        "description",
+        "baseCount",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "VaultFile": {
+      "title": "VaultFile",
+      "description": "Metadata record for uploaded ZIP archives and media thumbnails.",
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 255
+        },
+        "type": {
+          "type": "string",
+          "enum": ["ZIP Archive", "Thumbnail", "Screenshot"]
+        },
+        "size": {
+          "type": "string",
+          "maxLength": 32
+        },
+        "sizeBytes": {
+          "type": "number"
+        },
+        "projectTitle": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "uploadDate": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "uploadedBy": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "name",
+        "type",
+        "size",
+        "sizeBytes",
+        "projectTitle",
+        "uploadDate",
+        "uploadedBy",
+        "createdAt"
+      ]
+    },
+    "ActivityItem": {
+      "title": "ActivityItem",
+      "description": "Admin studio audit activity entry.",
+      "type": "object",
+      "properties": {
+        "icon": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "iconTone": {
+          "type": "string",
+          "enum": ["success", "primary", "warning"]
+        },
+        "message": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "highlight": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "timestamp": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "actorUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["icon", "iconTone", "message", "timestamp", "actorUid", "createdAt"]
+    },
+    "WebsiteSettings": {
+      "title": "WebsiteSettings",
+      "description": "Global site branding, YouTube/GitHub links, and SEO defaults.",
+      "type": "object",
+      "properties": {
+        "brandName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "contactEmail": {
+          "type": "string",
+          "maxLength": 254
+        },
+        "logoUrl": {
+          "type": "string",
+          "maxLength": 500000
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 600
+        },
+        "youtubeUrl": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "githubUrl": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "metaTitleSuffix": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "metaDescription": {
+          "type": "string",
+          "maxLength": 400
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "brandName",
+        "contactEmail",
+        "logoUrl",
+        "description",
+        "youtubeUrl",
+        "githubUrl",
+        "metaTitleSuffix",
+        "metaDescription",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Non-PII public profile and role metadata for authenticated users."
+    },
+    "/users/{userId}/private/{docId}": {
+      "schema": { "$ref": "#/entities/UserPrivateInfo" },
+      "description": "Isolated PII subcollection storing the user's verified email."
+    },
+    "/users/{userId}/savedProjects/{projectId}": {
+      "schema": { "$ref": "#/entities/SavedProject" },
+      "description": "User's bookmarked CodeNCraft projects."
+    },
+    "/admins/{userId}": {
+      "schema": { "$ref": "#/entities/AdminRole" },
+      "description": "Admin role allowlist documents."
+    },
+    "/projects/{projectId}": {
+      "schema": { "$ref": "#/entities/Project" },
+      "description": "Published and draft projects managed by the channel admin."
+    },
+    "/playlists/{playlistId}": {
+      "schema": { "$ref": "#/entities/Playlist" },
+      "description": "Curated learning track playlists."
+    },
+    "/categories/{categoryId}": {
+      "schema": { "$ref": "#/entities/Category" },
+      "description": "Topic categories for filtering projects."
+    },
+    "/files/{fileId}": {
+      "schema": { "$ref": "#/entities/VaultFile" },
+      "description": "Admin-managed archive and thumbnail metadata."
+    },
+    "/activities/{activityId}": {
+      "schema": { "$ref": "#/entities/ActivityItem" },
+      "description": "Admin Studio recent activity audit feed."
+    },
+    "/settings/{settingId}": {
+      "schema": { "$ref": "#/entities/WebsiteSettings" },
+      "description": "Public website configuration document (site)."
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "CodeVault",
+  "description": "Official project library and source code distribution hub for the CodeVault YouTube channel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

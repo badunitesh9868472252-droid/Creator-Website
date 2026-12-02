@@ -1,0 +1,337 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Management — CodeVault Studio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="946fd84be1366c38===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#D2BBFF',
+        'on-primary': '#3F008E',
+        'primary-container': '#7C3AED',
+        'on-primary-container': '#EDE0FF',
+        'secondary': '#ADC6FF',
+        'on-secondary': '#002E6A',
+        'secondary-container': '#0566D9',
+        'on-secondary-container': '#E6ECFF',
+        'tertiary': '#FFB784',
+        'on-tertiary': '#4F2500',
+        'tertiary-container': '#A15100',
+        'on-tertiary-container': '#FFE0CD',
+        'success': '#4ADE80',
+        'on-success': '#052E16',
+        'success-container': '#14532D',
+        'on-success-container': '#DCFCE7',
+        'warning': '#FBBF24',
+        'on-warning': '#451A03',
+        'warning-container': '#78350F',
+        'on-warning-container': '#FEF3C7',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#111318',
+        'on-background': '#E2E2E9',
+        'surface': '#111318',
+        'surface-dim': '#111318',
+        'surface-bright': '#37393F',
+        'surface-container-lowest': '#0C0E13',
+        'surface-container-low': '#1A1B21',
+        'surface-container': '#1E2025',
+        'surface-container-high': '#282A2F',
+        'surface-container-highest': '#33353A',
+        'on-surface': '#E2E2E9',
+        'surface-variant': '#4A4455',
+        'on-surface-variant': '#CCC3D8',
+        'outline': '#958DA1',
+        'outline-variant': '#4A4455',
+        'inverse-surface': '#E2E2E9',
+        'inverse-on-surface': '#2E3036',
+        'inverse-primary': '#732EE4',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=Red+Hat+Mono:wght@400;500&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex">
+
+  <!-- Private Admin Sidebar -->
+  <aside class="hidden lg:flex flex-col justify-between w-64 shrink-0 min-h-screen bg-surface-container-low border-r border-outline-variant p-4">
+    <div class="flex flex-col gap-6">
+      <div class="flex items-center gap-3 px-2 py-1">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBXGMgxOXW2gn_nvc-gy-2QxdsgiXUrp-dDX5rbEJazaKuL6RUsdDJae1YYaQkHFuG9TlIdaTxwP5MA41MHEkg3t7wt_EyvTQO-InSpvTEJJRJBhBVsjptIQem4eY-nt0NfcITIATmXChrKDzsNPNT9q17FxMwe9ntRRNeKxywKo5QGfeepHnUFBVOZe3wzF-1AnTlp49zbTFneilMcfWq0dZ7xaOuN6e55_XS6jjrBGghxSIezmm-Zxw" alt="CodeVault" class="w-8 h-8 rounded object-cover border border-outline-variant" data-stitch-original-src="4acb9ed8952e7bce===../../images/creator_avatar.jpg">
+        <div>
+          <p class="font-headline text-title-md text-on-surface leading-tight">CodeVault</p>
+          <p class="font-mono text-mono-sm text-primary">Admin Studio</p>
+        </div>
+      </div>
+
+      <nav aria-label="Admin Navigation" class="flex flex-col gap-1">
+        <a href="../admin-overview/AdminOverview.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+          <span>Overview</span>
+        </a>
+        <a href="../admin-projects/AdminProjects.html" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded bg-surface-container-high text-primary font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">folder_code</span>
+          <span>Projects</span>
+        </a>
+        <a href="../admin-add-project/AdminAddProject.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_box</span>
+          <span>Add Project</span>
+        </a>
+        <a href="#playlists" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">playlist_play</span>
+          <span>Playlists</span>
+        </a>
+        <a href="#categories" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">category</span>
+          <span>Categories</span>
+        </a>
+        <a href="#files" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">folder_zip</span>
+          <span>File Manager</span>
+        </a>
+        <a href="#settings" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">settings</span>
+          <span>Website Settings</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="pt-4 border-t border-outline-variant flex flex-col gap-2">
+      <a href="../home/Home.html" class="flex items-center gap-2.5 px-3 py-2 rounded bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+        <span>View Public Site</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- Main Workspace -->
+  <div class="flex-1 flex flex-col min-w-0">
+    <header class="h-16 px-gutter-md lg:px-8 border-b border-outline-variant bg-surface flex items-center justify-between gap-4">
+      <h1 class="font-headline text-headline-sm text-on-surface">Project Management</h1>
+      <a href="../admin-add-project/AdminAddProject.html" class="inline-flex items-center gap-2 px-4 py-2 rounded bg-primary-container text-on-primary-container font-label text-label-md hover:bg-inverse-primary transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+        <span>Add New Project</span>
+      </a>
+    </header>
+
+    <main class="flex-1 p-gutter-md lg:p-8 flex flex-col gap-6 max-w-6xl w-full">
+      <!-- Filter Toolbar -->
+      <section class="grid grid-cols-1 md:grid-cols-12 gap-3">
+        <div class="md:col-span-5 relative flex items-center">
+          <span class="material-symbols-outlined absolute left-3.5 text-outline text-title-md pointer-events-none" aria-hidden="true">search</span>
+          <input type="search" placeholder="Search projects by title or slug..." class="w-full pl-10 pr-4 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface placeholder:text-outline font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+        </div>
+        <div class="md:col-span-3">
+          <select aria-label="Filter by category" class="w-full px-3 py-2.5 rounded bg-surface-container border border-outline-variant text-on-surface font-body text-body-md">
+            <option>All Categories</option>
+            <option>AI &amp; Machine Learning</option>
+            <option>Full-Stack Development</option>
+            <option>Web Applications</option>
+            <option>Frontend Development</option>
+          </select>
+        </div>
+        <div class="md:col-span-2">
+          <select aria-label="Filter by publication status" class="w-full px-3 py-2.5 rounded bg-surface-container border border-outline-variant text-on-surface font-body text-body-md">
+            <option>All Statuses</option>
+            <option>Published</option>
+            <option>Draft</option>
+          </select>
+        </div>
+        <div class="md:col-span-2">
+          <select aria-label="Sort projects" class="w-full px-3 py-2.5 rounded bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-md">
+            <option>Sort: Latest</option>
+            <option>Most Downloaded</option>
+            <option>Title A–Z</option>
+          </select>
+        </div>
+      </section>
+
+      <!-- Project Management Table -->
+      <section data-component-id="table-interactive" data-component-type="table" data-component-variant="interactive" class="w-full overflow-x-auto rounded-md border border-outline-variant bg-surface-container">
+        <table class="w-full text-left border-collapse">
+          <thead class="bg-surface-container-low border-b border-outline-variant">
+            <tr>
+              <th scope="col" class="px-4 py-3 font-label text-label-md text-on-surface-variant"><span data-design-text-token="label-md">Project</span></th>
+              <th scope="col" class="px-4 py-3 font-label text-label-md text-on-surface-variant"><span data-design-text-token="label-md">Category</span></th>
+              <th scope="col" class="px-4 py-3 font-label text-label-md text-on-surface-variant"><span data-design-text-token="label-md">Status</span></th>
+              <th scope="col" class="px-4 py-3 font-label text-label-md text-on-surface-variant"><span data-design-text-token="label-md">Downloads</span></th>
+              <th scope="col" class="px-4 py-3 font-label text-label-md text-on-surface-variant whitespace-nowrap"><span data-design-text-token="label-md">Published Date</span></th>
+              <th scope="col" class="px-4 py-3 font-label text-label-md text-on-surface-variant text-right"><span data-design-text-token="label-md">Actions</span></th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-outline-variant">
+            <tr class="hover:bg-surface-container-high transition-colors duration-state-change">
+              <td class="px-4 py-3.5">
+                <div class="flex items-center gap-3">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBm8TrhFvgzI26CntrqOpxhUb_auAbAsgd9Y-14S1JhgfbnNDDpU2jInaY6MWHv0XHLM3XCAEnoU1Zyir6cmvU3SvKdE5Lqw6sJ7f3h-dLblp-o6-QRgt3Ir4d5glr-4hXbP7Yz4DLsy7VnOUYpdgmPvk28XAUSOFxFAO-rXSDU-2UJerau8oTkYKldyaVYxH24-xoyKCyFztS1uPpswCAtoxsRLeVO7Hr5tQPBRjyRltzDRp_09evmGW54cIo4U_s" alt="AI Video Clipper" class="w-16 h-9 rounded object-cover border border-outline-variant shrink-0" data-stitch-original-src="80908780eec35764===../../images/thumb_ai_video_clipper.jpg">
+                  <div>
+                    <p class="font-label text-label-lg text-on-surface">AI Video Clipper</p>
+                    <p class="font-mono text-mono-sm text-outline">/ai-video-clipper</p>
+                  </div>
+                </div>
+              </td>
+              <td class="px-4 py-3.5 font-body text-body-md text-on-surface-variant">AI &amp; Machine Learning</td>
+              <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-md">Published</span></td>
+              <td class="px-4 py-3.5 font-mono text-mono-md text-on-surface tabular-nums">14,280</td>
+              <td class="px-4 py-3.5 font-mono text-mono-sm text-outline tabular-nums">Nov 28, 2026</td>
+              <td class="px-4 py-3.5">
+                <div class="flex items-center justify-end gap-1.5">
+                  <a href="../admin-add-project/AdminAddProject.html" aria-label="Edit project" class="p-1.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:text-on-surface"><span class="material-symbols-outlined text-title-md" aria-hidden="true">edit</span></a>
+                  <a href="../project-details/ProjectDetails.html" aria-label="Preview project" class="p-1.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:text-on-surface"><span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span></a>
+                  <button type="button" aria-label="Unpublish project" class="p-1.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:text-warning cursor-pointer"><span class="material-symbols-outlined text-title-md" aria-hidden="true">unpublished</span></button>
+                  <button type="button" aria-label="Delete project" class="p-1.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:text-error cursor-pointer"><span class="material-symbols-outlined text-title-md" aria-hidden="true">delete</span></button>
+                </div>
+              </td>
+            </tr>
+
+            <tr class="hover:bg-surface-container-high transition-colors duration-state-change">
+              <td class="px-4 py-3.5">
+                <div class="flex items-center gap-3">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBsW16EroLGwdNpBy8zJLhk9LW75hbwXCozDBGrPqbZ1R3eZlx2TpZXjJ9z3qbmLPVmFHsm_c-VMVQZhBZc_c8WYHAIOi0CLxV_OOiIzJcMbfxd3JVsyuH0VSYlsELe2VyAO16vmpSK9SPFUAF4AoYhKZB09-I2hsdXccMF9rlP7w4x3zS0zPa2XdMUoX2zHwxGqCj2Tya5qbh5cNKdPfZ8XxnWz-MnzxrbuUCLbgu-LmxEmWpxaJTzSYs" alt="AI Chatbot" class="w-16 h-9 rounded object-cover border border-outline-variant shrink-0" data-stitch-original-src="5a4d18171966b2fa===../../images/thumb_ai_chatbot.jpg">
+                  <div>
+                    <p class="font-label text-label-lg text-on-surface">AI Chatbot</p>
+                    <p class="font-mono text-mono-sm text-outline">/ai-chatbot</p>
+                  </div>
+                </div>
+              </td>
+              <td class="px-4 py-3.5 font-body text-body-md text-on-surface-variant">AI &amp; Machine Learning</td>
+              <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-md">Published</span></td>
+              <td class="px-4 py-3.5 font-mono text-mono-md text-on-surface tabular-nums">7,650</td>
+              <td class="px-4 py-3.5 font-mono text-mono-sm text-outline tabular-nums">Nov 24, 2026</td>
+              <td class="px-4 py-3.5">
+                <div class="flex items-center justify-end gap-1.5">
+                  <a href="../admin-add-project/AdminAddProject.html" aria-label="Edit project" class="p-1.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:text-on-surface"><span class="material-symbols-outlined text-title-md" aria-hidden="true">edit</span></a>
+                  <a href="../project-details/ProjectDetails.html" aria-label="Preview project" class="p-1.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:text-on-surface"><span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span></a>
+                  <button type="button" aria-label="Unpublish project" class="p-1.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:text-warning cursor-pointer"><span class="material-symbols-outlined text-title-md" aria-hidden="true">unpublished</span></button>
+                  <button type="button" aria-label="Delete project" class="p-1.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:text-error cursor-pointer"><span class="material-symbols-outlined text-title-md" aria-hidden="true">delete</span></button>
+                </div>
+              </td>
+            </tr>
+
+            <tr class="hover:bg-surface-container-high transition-colors duration-state-change">
+              <td class="px-4 py-3.5">
+                <div class="flex items-center gap-3">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDJTIUzli3QKWXXZFOWFsL9sGNuoiaIiLx0Fx4L3HDUkXGx66F36BrN9TccFzS51UAJl1qAOV6e1INnEXO3wSuTM7YzFMSypsDuD53I41lYfJo2pih1WvAtlTohDsv7F3Wn12YFRTbSGur-nOzHpOplUsIKYtQOodICiM-t4NN9y7w_2eIXGZ0U6QdeTqu8JQygwSlE9FUQn2ZSWrWjUxGlmA2LJbrzRicPjTKYNCqQRoeaXEkLCkC2OvO-01DmHbJr7Q" alt="Developer Portfolio Builder" class="w-16 h-9 rounded object-cover border border-outline-variant shrink-0" data-stitch-original-src="db1e8ea7c7ab1407===../../images/thumb_portfolio_builder.jpg">
+                  <div>
+                    <p class="font-label text-label-lg text-on-surface">Developer Portfolio Builder</p>
+                    <p class="font-mono text-mono-sm text-outline">/developer-portfolio-builder</p>
+                  </div>
+                </div>
+              </td>
+              <td class="px-4 py-3.5 font-body text-body-md text-on-surface-variant">Full-Stack Development</td>
+              <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-md">Published</span></td>
+              <td class="px-4 py-3.5 font-mono text-mono-md text-on-surface tabular-nums">9,840</td>
+              <td class="px-4 py-3.5 font-mono text-mono-sm text-outline tabular-nums">Nov 19, 2026</td>
+              <td class="px-4 py-3.5">
+                <div class="flex items-center justify-end gap-1.5">
+                  <a href="../admin-add-project/AdminAddProject.html" aria-label="Edit project" class="p-1.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:text-on-surface"><span class="material-symbols-outlined text-title-md" aria-hidden="true">edit</span></a>
+                  <a href="../project-details/ProjectDetails.html" aria-label="Preview project" class="p-1.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:text-on-surface"><span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span></a>
+                  <button type="button" aria-label="Unpublish project" class="p-1.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:text-warning cursor-pointer"><span class="material-symbols-outlined text-title-md" aria-hidden="true">unpublished</span></button>
+                  <button type="button" aria-label="Delete project" class="p-1.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:text-error cursor-pointer"><span class="material-symbols-outlined text-title-md" aria-hidden="true">delete</span></button>
+                </div>
+              </td>
+            </tr>
+
+            <tr class="hover:bg-surface-container-high transition-colors duration-state-change">
+              <td class="px-4 py-3.5">
+                <div class="flex items-center gap-3">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDACAzOFvKzSifL7AgrfoJSEp6RZjxG3VDCTzepfosLUAYc6v5kEryTEWBaC1sS7z-Km1Ysr99HbqKKM8NuTUin-PbNAsJuEOyOUocNbgeVmzq9mSzLmIbGO8Ksxkidz1w0jXQDArMKAlhusOFE2ZuCY_fmW_-yhJEO5U6ebaBoOAHr59WnsA3W2ssKMc4XJ-46lzJJyTNfK13FtSo9ZMX9PU6_p7552qlOEpynUFMbsq4JvfsunEo_UNtHosWPzYU" alt="Expense Tracker" class="w-16 h-9 rounded object-cover border border-outline-variant shrink-0" data-stitch-original-src="7bb54b00c6114a67===../../images/thumb_expense_tracker.jpg">
+                  <div>
+                    <p class="font-label text-label-lg text-on-surface">Expense Tracker</p>
+                    <p class="font-mono text-mono-sm text-outline">/expense-tracker</p>
+                  </div>
+                </div>
+              </td>
+              <td class="px-4 py-3.5 font-body text-body-md text-on-surface-variant">Web Applications</td>
+              <td class="px-4 py-3.5"><span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-md">Draft</span></td>
+              <td class="px-4 py-3.5 font-mono text-mono-md text-on-surface tabular-nums">0</td>
+              <td class="px-4 py-3.5 font-mono text-mono-sm text-outline">—</td>
+              <td class="px-4 py-3.5">
+                <div class="flex items-center justify-end gap-1.5">
+                  <a href="../admin-add-project/AdminAddProject.html" aria-label="Edit project" class="p-1.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:text-on-surface"><span class="material-symbols-outlined text-title-md" aria-hidden="true">edit</span></a>
+                  <a href="../project-details/ProjectDetails.html" aria-label="Preview project" class="p-1.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:text-on-surface"><span class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span></a>
+                  <button type="button" aria-label="Publish project" class="p-1.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:text-success cursor-pointer"><span class="material-symbols-outlined text-title-md" aria-hidden="true">publish</span></button>
+                  <button type="button" aria-label="Delete project" class="p-1.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:text-error cursor-pointer"><span class="material-symbols-outlined text-title-md" aria-hidden="true">delete</span></button>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+
+
+</body></html>

@@ -1,0 +1,467 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Video Clipper — CodeVault</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="946fd84be1366c38===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#D2BBFF',
+        'on-primary': '#3F008E',
+        'primary-container': '#7C3AED',
+        'on-primary-container': '#EDE0FF',
+        'secondary': '#ADC6FF',
+        'on-secondary': '#002E6A',
+        'secondary-container': '#0566D9',
+        'on-secondary-container': '#E6ECFF',
+        'tertiary': '#FFB784',
+        'on-tertiary': '#4F2500',
+        'tertiary-container': '#A15100',
+        'on-tertiary-container': '#FFE0CD',
+        'success': '#4ADE80',
+        'on-success': '#052E16',
+        'success-container': '#14532D',
+        'on-success-container': '#DCFCE7',
+        'warning': '#FBBF24',
+        'on-warning': '#451A03',
+        'warning-container': '#78350F',
+        'on-warning-container': '#FEF3C7',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#111318',
+        'on-background': '#E2E2E9',
+        'surface': '#111318',
+        'surface-dim': '#111318',
+        'surface-bright': '#37393F',
+        'surface-container-lowest': '#0C0E13',
+        'surface-container-low': '#1A1B21',
+        'surface-container': '#1E2025',
+        'surface-container-high': '#282A2F',
+        'surface-container-highest': '#33353A',
+        'on-surface': '#E2E2E9',
+        'surface-variant': '#4A4455',
+        'on-surface-variant': '#CCC3D8',
+        'outline': '#958DA1',
+        'outline-variant': '#4A4455',
+        'inverse-surface': '#E2E2E9',
+        'inverse-on-surface': '#2E3036',
+        'inverse-primary': '#732EE4',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=Red+Hat+Mono:wght@400;500&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Global Sticky Navigation -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+      <a href="../home/Home.html" class="flex items-center gap-3 shrink-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBXGMgxOXW2gn_nvc-gy-2QxdsgiXUrp-dDX5rbEJazaKuL6RUsdDJae1YYaQkHFuG9TlIdaTxwP5MA41MHEkg3t7wt_EyvTQO-InSpvTEJJRJBhBVsjptIQem4eY-nt0NfcITIATmXChrKDzsNPNT9q17FxMwe9ntRRNeKxywKo5QGfeepHnUFBVOZe3wzF-1AnTlp49zbTFneilMcfWq0dZ7xaOuN6e55_XS6jjrBGghxSIezmm-Zxw" alt="CodeVault logo" class="w-9 h-9 rounded object-cover border border-outline-variant" data-stitch-original-src="4acb9ed8952e7bce===../../images/creator_avatar.jpg">
+        <span class="font-headline text-headline-sm text-on-surface">CodeVault</span>
+      </a>
+      <nav aria-label="Primary" class="hidden lg:flex items-center gap-1">
+        <a href="../home/Home.html" class="px-3.5 py-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">Home</a>
+        <a href="../explore-projects/ExploreProjects.html" aria-current="page" class="px-3.5 py-2 rounded bg-surface-container-high text-primary font-label text-label-lg">Projects</a>
+        <a href="../playlists/Playlists.html" class="px-3.5 py-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">Playlists</a>
+        <a href="../explore-projects/ExploreProjects.html" class="px-3.5 py-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">Categories</a>
+        <a href="../home/Home.html#about" class="px-3.5 py-2 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">About</a>
+      </nav>
+      <div class="flex items-center gap-2.5 shrink-0">
+        <a href="../explore-projects/ExploreProjects.html" aria-label="Search projects" class="inline-flex items-center justify-center w-9 h-9 rounded bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+        </a>
+        <a href="../home/Home.html#youtube-channel" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-md hover:border-outline transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">play_circle</span>
+          <span>YouTube</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md lg:px-page-margin py-10 flex flex-col gap-12">
+    <!-- Breadcrumb -->
+    <nav aria-label="Breadcrumb" class="flex items-center gap-2 font-body text-body-sm text-outline">
+      <a href="../explore-projects/ExploreProjects.html" class="hover:text-on-surface">Projects</a>
+      <span class="material-symbols-outlined text-body-sm" aria-hidden="true">chevron_right</span>
+      <a href="../explore-projects/ExploreProjects.html" class="hover:text-on-surface">AI &amp; Machine Learning</a>
+      <span class="material-symbols-outlined text-body-sm" aria-hidden="true">chevron_right</span>
+      <span class="text-on-surface">AI Video Clipper</span>
+    </nav>
+
+    <!-- A. Project Header -->
+    <section class="flex flex-col lg:flex-row lg:items-start justify-between gap-6 pb-8 border-b border-outline-variant">
+      <div class="flex flex-col gap-4 max-w-3xl">
+        <div class="flex flex-wrap items-center gap-2.5">
+          <span class="px-3 py-1 rounded-full bg-surface-container-high border border-outline-variant font-label text-label-md text-primary">AI &amp; Machine Learning</span>
+          <span class="px-3 py-1 rounded-full bg-surface-container border border-outline-variant font-label text-label-md text-on-surface-variant">Advanced</span>
+          <span class="font-mono text-mono-sm text-outline tabular-nums">Published Nov 28, 2026</span>
+        </div>
+        <h1 class="font-display text-display-md-mobile lg:text-display-md text-on-surface">AI Video Clipper</h1>
+        <p class="font-body text-body-lg text-on-surface-variant text-pretty">
+          Automated long-form video highlight detector and vertical clip exporter. Transcribes audio with Whisper, scores engaging segments, and renders 9:16 MP4s via FFmpeg.
+        </p>
+        <div class="flex flex-wrap gap-2 pt-1">
+          <span class="px-3 py-1 rounded-full bg-surface-container border border-outline-variant font-label text-label-md text-on-surface-variant">React</span>
+          <span class="px-3 py-1 rounded-full bg-surface-container border border-outline-variant font-label text-label-md text-on-surface-variant">TypeScript</span>
+          <span class="px-3 py-1 rounded-full bg-surface-container border border-outline-variant font-label text-label-md text-on-surface-variant">Python</span>
+          <span class="px-3 py-1 rounded-full bg-surface-container border border-outline-variant font-label text-label-md text-on-surface-variant">FastAPI</span>
+          <span class="px-3 py-1 rounded-full bg-surface-container border border-outline-variant font-label text-label-md text-on-surface-variant">FFmpeg</span>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap lg:flex-col gap-3 shrink-0">
+        <a href="#download-source" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-primary-container text-on-primary-container font-label text-label-lg hover:bg-inverse-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+          <span data-design-text-token="label-lg">Download Source Code</span>
+        </a>
+        <div class="flex gap-3">
+          <a href="#github" class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-md hover:border-outline transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">code</span>
+            <span>GitHub Repo</span>
+          </a>
+          <a href="#demo" class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-md hover:border-outline transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-secondary text-title-md" aria-hidden="true">open_in_new</span>
+            <span>Live Demo</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- B. Project Preview Gallery + C. YouTube Demo -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+      <div class="lg:col-span-7 flex flex-col gap-3">
+        <div class="relative rounded-md overflow-hidden border border-outline-variant bg-surface-container-lowest">
+          <img id="main-gallery-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBm8TrhFvgzI26CntrqOpxhUb_auAbAsgd9Y-14S1JhgfbnNDDpU2jInaY6MWHv0XHLM3XCAEnoU1Zyir6cmvU3SvKdE5Lqw6sJ7f3h-dLblp-o6-QRgt3Ir4d5glr-4hXbP7Yz4DLsy7VnOUYpdgmPvk28XAUSOFxFAO-rXSDU-2UJerau8oTkYKldyaVYxH24-xoyKCyFztS1uPpswCAtoxsRLeVO7Hr5tQPBRjyRltzDRp_09evmGW54cIo4U_s" alt="AI Video Clipper main timeline view" class="w-full aspect-video object-cover" data-stitch-original-src="80908780eec35764===../../images/thumb_ai_video_clipper.jpg">
+        </div>
+        <div class="grid grid-cols-3 gap-3">
+          <button type="button" onclick="setGallery(&#39;../../images/thumb_ai_video_clipper.jpg&#39;)" class="rounded overflow-hidden border-2 border-primary cursor-pointer">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBm8TrhFvgzI26CntrqOpxhUb_auAbAsgd9Y-14S1JhgfbnNDDpU2jInaY6MWHv0XHLM3XCAEnoU1Zyir6cmvU3SvKdE5Lqw6sJ7f3h-dLblp-o6-QRgt3Ir4d5glr-4hXbP7Yz4DLsy7VnOUYpdgmPvk28XAUSOFxFAO-rXSDU-2UJerau8oTkYKldyaVYxH24-xoyKCyFztS1uPpswCAtoxsRLeVO7Hr5tQPBRjyRltzDRp_09evmGW54cIo4U_s" alt="Timeline workspace" class="w-full aspect-video object-cover" data-stitch-original-src="80908780eec35764===../../images/thumb_ai_video_clipper.jpg">
+          </button>
+          <button type="button" onclick="setGallery(&#39;../../images/yt_featured_thumb.jpg&#39;)" class="rounded overflow-hidden border border-outline-variant hover:border-outline cursor-pointer">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAB6gSgqPZ_6_gYavWXMfliu6AikLkOyMB4W2bAQ1RVPvkzkw5HRtyh1XcjBdREThzOum14HpQDGEUeYt2cDoo8q9eH-IYtH047o_ogEuLYLPYGeAUwgcbCEyGmvAk-yWQYfLRLd_SDkRDby6meZUei450K8PrqIp9AEsCMr9a8oRUAuwxk5r4PXFiFR9fGXJIlL39tc_onvKxmEuDHI-YZv2-9lUYZPMTBLuiQ1kJR6hKRw2UYAOAtPPE1_Q" alt="Export workflow" class="w-full aspect-video object-cover" data-stitch-original-src="7387a10be72b6184===../../images/yt_featured_thumb.jpg">
+          </button>
+          <button type="button" onclick="setGallery(&#39;../../images/thumb_ai_chatbot.jpg&#39;)" class="rounded overflow-hidden border border-outline-variant hover:border-outline cursor-pointer">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBsW16EroLGwdNpBy8zJLhk9LW75hbwXCozDBGrPqbZ1R3eZlx2TpZXjJ9z3qbmLPVmFHsm_c-VMVQZhBZc_c8WYHAIOi0CLxV_OOiIzJcMbfxd3JVsyuH0VSYlsELe2VyAO16vmpSK9SPFUAF4AoYhKZB09-I2hsdXccMF9rlP7w4x3zS0zPa2XdMUoX2zHwxGqCj2Tya5qbh5cNKdPfZ8XxnWz-MnzxrbuUCLbgu-LmxEmWpxaJTzSYs" alt="Transcript prompt panel" class="w-full aspect-video object-cover" data-stitch-original-src="5a4d18171966b2fa===../../images/thumb_ai_chatbot.jpg">
+          </button>
+        </div>
+      </div>
+
+      <!-- C. YouTube Demonstration -->
+      <div class="lg:col-span-5 flex flex-col gap-3">
+        <div class="rounded-md bg-surface-container border border-outline-variant overflow-hidden flex flex-col h-full justify-between">
+          <div>
+            <div class="relative aspect-video bg-surface-container-lowest">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAB6gSgqPZ_6_gYavWXMfliu6AikLkOyMB4W2bAQ1RVPvkzkw5HRtyh1XcjBdREThzOum14HpQDGEUeYt2cDoo8q9eH-IYtH047o_ogEuLYLPYGeAUwgcbCEyGmvAk-yWQYfLRLd_SDkRDby6meZUei450K8PrqIp9AEsCMr9a8oRUAuwxk5r4PXFiFR9fGXJIlL39tc_onvKxmEuDHI-YZv2-9lUYZPMTBLuiQ1kJR6hKRw2UYAOAtPPE1_Q" alt="YouTube walkthrough video" class="w-full h-full object-cover" data-stitch-original-src="7387a10be72b6184===../../images/yt_featured_thumb.jpg">
+              <div class="absolute inset-0 flex items-center justify-center">
+                <a href="#watch-yt" aria-label="Play YouTube demonstration" class="w-14 h-14 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center hover:bg-inverse-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">play_arrow</span>
+                </a>
+              </div>
+            </div>
+            <div class="p-5 flex flex-col gap-2">
+              <span class="font-label text-label-sm text-primary">YouTube Walkthrough</span>
+              <h2 class="font-title text-title-lg text-on-surface">Full Architecture &amp; Build Guide</h2>
+              <p class="font-body text-body-md text-on-surface-variant">
+                42-minute step-by-step episode covering Whisper diarization, FFmpeg filtergraphs, and the React timeline scrubber.
+              </p>
+            </div>
+          </div>
+          <div class="px-5 pb-5">
+            <a href="#watch-yt" class="inline-flex items-center gap-2 font-label text-label-md text-secondary hover:underline">
+              <span>Watch on YouTube</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. Description & E. Features & F. Tech Stack -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+      <div class="lg:col-span-7 flex flex-col gap-8">
+        <!-- D. Description -->
+        <div class="flex flex-col gap-3">
+          <h2 class="font-headline text-headline-md text-on-surface">Project Overview</h2>
+          <p class="font-body text-body-lg text-on-surface-variant max-w-prose">
+            Creators often record 45-minute technical tutorials and spend hours scrubbing timelines for 45-second highlights. AI Video Clipper automates that workflow locally without uploading raw 4K footage to expensive cloud SaaS tools.
+          </p>
+          <p class="font-body text-body-md text-on-surface-variant max-w-prose">
+            The backend runs OpenAI Whisper for word-level timestamps, scores transcript segments for self-contained explanations, and invokes FFmpeg to crop, center-track, and burn clean subtitles into vertical MP4s.
+          </p>
+        </div>
+
+        <!-- E. Features -->
+        <div class="flex flex-col gap-4">
+          <h2 class="font-headline text-headline-md text-on-surface">Key Features</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="p-4 rounded-md bg-surface-container border border-outline-variant flex gap-3">
+              <span class="material-symbols-outlined text-primary shrink-0" aria-hidden="true">graphic_eq</span>
+              <div>
+                <h3 class="font-title text-title-md text-on-surface">Word-Level Timestamps</h3>
+                <p class="font-body text-body-sm text-on-surface-variant mt-1">Local Whisper transcription with accurate subtitle synchronization.</p>
+              </div>
+            </div>
+            <div class="p-4 rounded-md bg-surface-container border border-outline-variant flex gap-3">
+              <span class="material-symbols-outlined text-secondary shrink-0" aria-hidden="true">crop</span>
+              <div>
+                <h3 class="font-title text-title-md text-on-surface">9:16 Smart Framing</h3>
+                <p class="font-body text-body-sm text-on-surface-variant mt-1">FFmpeg crop presets for Shorts, Reels, and TikTok exports.</p>
+              </div>
+            </div>
+            <div class="p-4 rounded-md bg-surface-container border border-outline-variant flex gap-3">
+              <span class="material-symbols-outlined text-primary shrink-0" aria-hidden="true">view_timeline</span>
+              <div>
+                <h3 class="font-title text-title-md text-on-surface">Interactive Scrubber</h3>
+                <p class="font-body text-body-sm text-on-surface-variant mt-1">Trim start and end handles in React before queuing batch renders.</p>
+              </div>
+            </div>
+            <div class="p-4 rounded-md bg-surface-container border border-outline-variant flex gap-3">
+              <span class="material-symbols-outlined text-secondary shrink-0" aria-hidden="true">subtitles</span>
+              <div>
+                <h3 class="font-title text-title-md text-on-surface">Burned-In Captions</h3>
+                <p class="font-body text-body-sm text-on-surface-variant mt-1">Configurable ASS subtitle styling with speaker highlight cues.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- G. Installation Instructions -->
+        <div class="flex flex-col gap-4">
+          <h2 class="font-headline text-headline-md text-on-surface">Installation Instructions</h2>
+          <div class="p-4 rounded-md bg-surface-container border border-outline-variant flex flex-col gap-2">
+            <h3 class="font-title text-title-md text-on-surface">Requirements</h3>
+            <p class="font-body text-body-md text-on-surface-variant">Node.js 20+, Python 3.11+, and FFmpeg installed on your system PATH.</p>
+          </div>
+
+          <div class="rounded-md bg-surface-container-lowest border border-outline-variant overflow-hidden">
+            <div class="px-4 py-2.5 bg-surface-container-low border-b border-outline-variant flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-outline">1. Clone &amp; install dependencies</span>
+              <button type="button" onclick="copyCode(&#39;cmd-1&#39;, this)" class="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-surface-container border border-outline-variant font-label text-label-sm text-on-surface-variant hover:text-on-surface cursor-pointer">
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">content_copy</span>
+                <span>Copy</span>
+              </button>
+            </div>
+            <pre id="cmd-1" class="p-4 font-mono text-mono-md text-on-surface overflow-x-auto"><code>git clone https://github.com/codevault/ai-video-clipper.git
+cd ai-video-clipper
+npm install &amp;&amp; pip install -r backend/requirements.txt</code></pre>
+          </div>
+
+          <div class="rounded-md bg-surface-container-lowest border border-outline-variant overflow-hidden">
+            <div class="px-4 py-2.5 bg-surface-container-low border-b border-outline-variant flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-outline">2. Configure .env &amp; launch</span>
+              <button type="button" onclick="copyCode(&#39;cmd-2&#39;, this)" class="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-surface-container border border-outline-variant font-label text-label-sm text-on-surface-variant hover:text-on-surface cursor-pointer">
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">content_copy</span>
+                <span>Copy</span>
+              </button>
+            </div>
+            <pre id="cmd-2" class="p-4 font-mono text-mono-md text-on-surface overflow-x-auto"><code>cp .env.example .env
+# Set WHISPER_MODEL=base and FFMPEG_BIN=ffmpeg
+npm run dev:all</code></pre>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Sidebar: H. Source Code Download, F. Tech Stack, I. License -->
+      <aside class="lg:col-span-5 flex flex-col gap-6">
+        <!-- H. Source Code Download Section -->
+        <div id="download-source" class="p-6 rounded-lg bg-surface-container border border-primary flex flex-col gap-5">
+          <div class="flex items-start justify-between gap-3">
+            <div>
+              <span class="font-label text-label-sm text-primary">Complete Source Archive</span>
+              <h2 class="font-headline text-headline-md text-on-surface mt-1">Download Source Code</h2>
+            </div>
+            <span class="px-2.5 py-1 rounded-full bg-surface-container-high font-mono text-mono-sm text-on-surface">v1.4.2</span>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3 p-4 rounded bg-surface-container-low border border-outline-variant">
+            <div>
+              <p class="font-body text-body-sm text-outline">Archive Size</p>
+              <p class="font-mono text-mono-md text-on-surface tabular-nums">12.4 MB (.zip)</p>
+            </div>
+            <div>
+              <p class="font-body text-body-sm text-outline">Downloads</p>
+              <p class="font-mono text-mono-md text-on-surface tabular-nums">14,280</p>
+            </div>
+            <div>
+              <p class="font-body text-body-sm text-outline">Last Updated</p>
+              <p class="font-mono text-mono-md text-on-surface tabular-nums">Nov 28, 2026</p>
+            </div>
+            <div>
+              <p class="font-body text-body-sm text-outline">License</p>
+              <p class="font-mono text-mono-md text-on-surface">MIT</p>
+            </div>
+          </div>
+
+          <button type="button" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-primary-container text-on-primary-container font-label text-label-lg hover:bg-inverse-primary transition-colors duration-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">folder_zip</span>
+            <span>Download ai-video-clipper-v1.4.2.zip</span>
+          </button>
+
+          <a href="#github" class="w-full inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-md hover:border-outline transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">code</span>
+            <span>Browse on GitHub</span>
+          </a>
+        </div>
+
+        <!-- F. Technology Stack -->
+        <div class="p-6 rounded-md bg-surface-container border border-outline-variant flex flex-col gap-4">
+          <h2 class="font-headline text-headline-sm text-on-surface">Technology Stack</h2>
+          <div class="grid grid-cols-2 gap-3">
+            <div class="p-3 rounded bg-surface-container-low border border-outline-variant flex items-center gap-2.5">
+              <span class="material-symbols-outlined text-secondary" aria-hidden="true">deployed_code</span>
+              <span class="font-label text-label-md text-on-surface">React 19</span>
+            </div>
+            <div class="p-3 rounded bg-surface-container-low border border-outline-variant flex items-center gap-2.5">
+              <span class="material-symbols-outlined text-secondary" aria-hidden="true">code</span>
+              <span class="font-label text-label-md text-on-surface">TypeScript</span>
+            </div>
+            <div class="p-3 rounded bg-surface-container-low border border-outline-variant flex items-center gap-2.5">
+              <span class="material-symbols-outlined text-primary" aria-hidden="true">terminal</span>
+              <span class="font-label text-label-md text-on-surface">Python 3.11</span>
+            </div>
+            <div class="p-3 rounded bg-surface-container-low border border-outline-variant flex items-center gap-2.5">
+              <span class="material-symbols-outlined text-success" aria-hidden="true">bolt</span>
+              <span class="font-label text-label-md text-on-surface">FastAPI</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- I. License & Usage -->
+        <div class="p-6 rounded-md bg-surface-container border border-outline-variant flex flex-col gap-2">
+          <h2 class="font-headline text-headline-sm text-on-surface">License &amp; Usage</h2>
+          <p class="font-body text-body-md text-on-surface-variant">
+            Released under the MIT License. You may modify, self-host, and use this project in personal or commercial products with attribution.
+          </p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- J. Related Projects -->
+    <section class="pt-8 border-t border-outline-variant">
+      <h2 class="font-headline text-headline-md text-on-surface mb-6">Related Projects</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <a href="../project-details/ProjectDetails.html" class="rounded-md bg-surface-container border border-outline-variant overflow-hidden hover:border-outline transition-colors duration-state-change">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBsW16EroLGwdNpBy8zJLhk9LW75hbwXCozDBGrPqbZ1R3eZlx2TpZXjJ9z3qbmLPVmFHsm_c-VMVQZhBZc_c8WYHAIOi0CLxV_OOiIzJcMbfxd3JVsyuH0VSYlsELe2VyAO16vmpSK9SPFUAF4AoYhKZB09-I2hsdXccMF9rlP7w4x3zS0zPa2XdMUoX2zHwxGqCj2Tya5qbh5cNKdPfZ8XxnWz-MnzxrbuUCLbgu-LmxEmWpxaJTzSYs" alt="AI Chatbot" class="w-full aspect-video object-cover" data-stitch-original-src="5a4d18171966b2fa===../../images/thumb_ai_chatbot.jpg">
+          <div class="p-4">
+            <h3 class="font-title text-title-md text-on-surface">AI Chatbot</h3>
+            <p class="font-mono text-mono-sm text-outline mt-1">Python • FastAPI</p>
+          </div>
+        </a>
+        <a href="../project-details/ProjectDetails.html" class="rounded-md bg-surface-container border border-outline-variant overflow-hidden hover:border-outline transition-colors duration-state-change">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDJTIUzli3QKWXXZFOWFsL9sGNuoiaIiLx0Fx4L3HDUkXGx66F36BrN9TccFzS51UAJl1qAOV6e1INnEXO3wSuTM7YzFMSypsDuD53I41lYfJo2pih1WvAtlTohDsv7F3Wn12YFRTbSGur-nOzHpOplUsIKYtQOodICiM-t4NN9y7w_2eIXGZ0U6QdeTqu8JQygwSlE9FUQn2ZSWrWjUxGlmA2LJbrzRicPjTKYNCqQRoeaXEkLCkC2OvO-01DmHbJr7Q" alt="Developer Portfolio Builder" class="w-full aspect-video object-cover" data-stitch-original-src="db1e8ea7c7ab1407===../../images/thumb_portfolio_builder.jpg">
+          <div class="p-4">
+            <h3 class="font-title text-title-md text-on-surface">Developer Portfolio Builder</h3>
+            <p class="font-mono text-mono-sm text-outline mt-1">Next.js • TypeScript</p>
+          </div>
+        </a>
+        <a href="../project-details/ProjectDetails.html" class="rounded-md bg-surface-container border border-outline-variant overflow-hidden hover:border-outline transition-colors duration-state-change">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDCgEeMKF9DkE7Dv55mfMtXUAyo_wh4646I21-tAmX7Y1Xz5AcHXFrYF4h7Ru46iiYN9aCZQmfGDS3fPr70s1U88hZ_XF7fnAqyJl76vLSpklZ8ydnumHVBNWL9Q7rBnJ7UdWEfDnkKlE1gY6VFD77kfid05qif37EX28LnYts2W-TZIioeLUnizzCRTZ_uj4oVsALc8HAP96zOJKHx08V-EnKzUlQVkX1c7MdZuk6vVboYC5UoNiHOMlnUiQA" alt="Personal Music Player" class="w-full aspect-video object-cover" data-stitch-original-src="920a4cb7c9763169===../../images/thumb_music_player.jpg">
+          <div class="p-4">
+            <h3 class="font-title text-title-md text-on-surface">Personal Music Player</h3>
+            <p class="font-mono text-mono-sm text-outline mt-1">JavaScript • Web Audio</p>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-outline-variant bg-surface-container-lowest">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="font-body text-body-sm text-outline">© 2026 CodeVault. All rights reserved.</p>
+      <p class="font-mono text-mono-sm text-outline">No account required • MIT Open Source</p>
+    </div>
+  </footer>
+
+  <script>
+    function setGallery(src) {
+      document.getElementById('main-gallery-img').src = src;
+    }
+    function copyCode(id, btn) {
+      const text = document.getElementById(id).innerText;
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(text).catch(() => {});
+      }
+      const label = btn.querySelector('span:last-child');
+      if (label) {
+        label.textContent = 'Copied';
+        setTimeout(() => { label.textContent = 'Copy'; }, 1500);
+      }
+    }
+  </script>
+
+
+</body></html>

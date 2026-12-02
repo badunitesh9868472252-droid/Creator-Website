@@ -1,0 +1,316 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add New Project — CodeVault Studio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="946fd84be1366c38===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#D2BBFF',
+        'on-primary': '#3F008E',
+        'primary-container': '#7C3AED',
+        'on-primary-container': '#EDE0FF',
+        'secondary': '#ADC6FF',
+        'on-secondary': '#002E6A',
+        'secondary-container': '#0566D9',
+        'on-secondary-container': '#E6ECFF',
+        'tertiary': '#FFB784',
+        'on-tertiary': '#4F2500',
+        'tertiary-container': '#A15100',
+        'on-tertiary-container': '#FFE0CD',
+        'success': '#4ADE80',
+        'on-success': '#052E16',
+        'success-container': '#14532D',
+        'on-success-container': '#DCFCE7',
+        'warning': '#FBBF24',
+        'on-warning': '#451A03',
+        'warning-container': '#78350F',
+        'on-warning-container': '#FEF3C7',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#111318',
+        'on-background': '#E2E2E9',
+        'surface': '#111318',
+        'surface-dim': '#111318',
+        'surface-bright': '#37393F',
+        'surface-container-lowest': '#0C0E13',
+        'surface-container-low': '#1A1B21',
+        'surface-container': '#1E2025',
+        'surface-container-high': '#282A2F',
+        'surface-container-highest': '#33353A',
+        'on-surface': '#E2E2E9',
+        'surface-variant': '#4A4455',
+        'on-surface-variant': '#CCC3D8',
+        'outline': '#958DA1',
+        'outline-variant': '#4A4455',
+        'inverse-surface': '#E2E2E9',
+        'inverse-on-surface': '#2E3036',
+        'inverse-primary': '#732EE4',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=Red+Hat+Mono:wght@400;500&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex">
+
+  <!-- Private Admin Sidebar -->
+  <aside class="hidden lg:flex flex-col justify-between w-64 shrink-0 min-h-screen bg-surface-container-low border-r border-outline-variant p-4">
+    <div class="flex flex-col gap-6">
+      <div class="flex items-center gap-3 px-2 py-1">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBXGMgxOXW2gn_nvc-gy-2QxdsgiXUrp-dDX5rbEJazaKuL6RUsdDJae1YYaQkHFuG9TlIdaTxwP5MA41MHEkg3t7wt_EyvTQO-InSpvTEJJRJBhBVsjptIQem4eY-nt0NfcITIATmXChrKDzsNPNT9q17FxMwe9ntRRNeKxywKo5QGfeepHnUFBVOZe3wzF-1AnTlp49zbTFneilMcfWq0dZ7xaOuN6e55_XS6jjrBGghxSIezmm-Zxw" alt="CodeVault" class="w-8 h-8 rounded object-cover border border-outline-variant" data-stitch-original-src="4acb9ed8952e7bce===../../images/creator_avatar.jpg">
+        <div>
+          <p class="font-headline text-title-md text-on-surface leading-tight">CodeVault</p>
+          <p class="font-mono text-mono-sm text-primary">Admin Studio</p>
+        </div>
+      </div>
+
+      <nav aria-label="Admin Navigation" class="flex flex-col gap-1">
+        <a href="../admin-overview/AdminOverview.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+          <span>Overview</span>
+        </a>
+        <a href="../admin-projects/AdminProjects.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">folder_code</span>
+          <span>Projects</span>
+        </a>
+        <a href="../admin-add-project/AdminAddProject.html" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded bg-surface-container-high text-primary font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_box</span>
+          <span>Add Project</span>
+        </a>
+        <a href="#playlists" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">playlist_play</span>
+          <span>Playlists</span>
+        </a>
+        <a href="#categories" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">category</span>
+          <span>Categories</span>
+        </a>
+        <a href="#files" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">folder_zip</span>
+          <span>File Manager</span>
+        </a>
+        <a href="#settings" class="flex items-center gap-3 px-3 py-2.5 rounded text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-label text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">settings</span>
+          <span>Website Settings</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="pt-4 border-t border-outline-variant flex flex-col gap-2">
+      <a href="../home/Home.html" class="flex items-center gap-2.5 px-3 py-2 rounded bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+        <span>View Public Site</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- Main Workspace -->
+  <div class="flex-1 flex flex-col min-w-0">
+    <header class="h-16 px-gutter-md lg:px-8 border-b border-outline-variant bg-surface flex items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <a href="../admin-projects/AdminProjects.html" aria-label="Back to projects" class="p-1.5 rounded bg-surface-container border border-outline-variant text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+        </a>
+        <h1 class="font-headline text-headline-sm text-on-surface">Add New Project</h1>
+      </div>
+      <div class="flex items-center gap-2.5">
+        <button type="button" class="px-4 py-2 rounded bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-md hover:border-outline cursor-pointer">Save as Draft</button>
+        <a href="../project-details/ProjectDetails.html" class="hidden sm:inline-flex px-4 py-2 rounded bg-surface-container border border-outline-variant text-on-surface-variant font-label text-label-md hover:text-on-surface">Preview</a>
+        <button type="button" class="px-4 py-2 rounded bg-primary-container text-on-primary-container font-label text-label-md hover:bg-inverse-primary cursor-pointer">Publish Project</button>
+      </div>
+    </header>
+
+    <main class="flex-1 p-gutter-md lg:p-8 max-w-5xl w-full">
+      <form class="flex flex-col gap-8">
+        <!-- Section 1: Basic Information -->
+        <section class="p-6 rounded-md bg-surface-container border border-outline-variant flex flex-col gap-5">
+          <h2 class="font-headline text-headline-sm text-on-surface">1. Basic Information</h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Project Title</span>
+              <input type="text" placeholder="e.g. AI Video Clipper" class="w-full px-3.5 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface placeholder:text-outline font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface">URL Slug</span>
+              <input type="text" placeholder="ai-video-clipper" class="w-full px-3.5 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface placeholder:text-outline font-mono text-mono-md focus:border-primary focus:ring-1 focus:ring-primary">
+            </label>
+          </div>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-on-surface">Short Description</span>
+            <input type="text" placeholder="One-sentence summary shown on project cards..." class="w-full px-3.5 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface placeholder:text-outline font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary">
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-on-surface">Detailed Description</span>
+            <textarea rows="4" placeholder="Explain what the project does, why it was built, and its core architecture..." class="w-full px-3.5 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface placeholder:text-outline font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary"></textarea>
+          </label>
+        </section>
+
+        <!-- Section 2: Media & Source Code ZIP -->
+        <section class="p-6 rounded-md bg-surface-container border border-outline-variant flex flex-col gap-5">
+          <h2 class="font-headline text-headline-sm text-on-surface">2. Media &amp; Source Code Package</h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="p-6 rounded border border-dashed border-outline-variant bg-surface-container-lowest flex flex-col items-center text-center gap-2">
+              <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">image</span>
+              <p class="font-label text-label-md text-on-surface">Upload Project Thumbnail</p>
+              <p class="font-body text-body-sm text-outline">16:9 PNG or JPG, recommended 1280×720</p>
+            </div>
+            <div class="p-6 rounded border border-dashed border-outline-variant bg-surface-container-lowest flex flex-col items-center text-center gap-2">
+              <span class="material-symbols-outlined text-secondary text-headline-md" aria-hidden="true">folder_zip</span>
+              <p class="font-label text-label-md text-on-surface">Upload Source Code ZIP</p>
+              <p class="font-body text-body-sm text-outline">Clean archive without node_modules (max 150 MB)</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 3: Classification & External Links -->
+        <section class="p-6 rounded-md bg-surface-container border border-outline-variant flex flex-col gap-5">
+          <h2 class="font-headline text-headline-sm text-on-surface">3. Classification &amp; External Links</h2>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface">Category</span>
+              <select class="w-full px-3.5 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md">
+                <option>AI &amp; Machine Learning</option>
+                <option>Full-Stack Development</option>
+                <option>Frontend Development</option>
+                <option>Developer Tools</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface">Difficulty Level</span>
+              <select class="w-full px-3.5 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md">
+                <option>Beginner</option>
+                <option>Intermediate</option>
+                <option>Advanced</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface">Playlist</span>
+              <select class="w-full px-3.5 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md">
+                <option>AI &amp; Machine Learning Projects</option>
+                <option>React Projects</option>
+                <option>Full-Stack Projects</option>
+              </select>
+            </label>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface">YouTube Video URL</span>
+              <input type="url" placeholder="https://youtube.com/watch?v=..." class="w-full px-3.5 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface placeholder:text-outline font-body text-body-md">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface">GitHub Repository URL</span>
+              <input type="url" placeholder="https://github.com/codevault/..." class="w-full px-3.5 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface placeholder:text-outline font-body text-body-md">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface">Live Demo URL</span>
+              <input type="url" placeholder="https://demo.codevault.dev/..." class="w-full px-3.5 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface placeholder:text-outline font-body text-body-md">
+            </label>
+          </div>
+        </section>
+
+        <!-- Section 4: Documentation & Release Metadata -->
+        <section class="p-6 rounded-md bg-surface-container border border-outline-variant flex flex-col gap-5">
+          <h2 class="font-headline text-headline-sm text-on-surface">4. Installation &amp; Release Metadata</h2>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-on-surface">Installation Instructions (Markdown / Commands)</span>
+            <textarea rows="4" placeholder="git clone ...
+npm install
+npm run dev" class="w-full px-3.5 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface placeholder:text-outline font-mono text-mono-md"></textarea>
+          </label>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-center">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface">Version Number</span>
+              <input type="text" value="v1.0.0" class="w-full px-3.5 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-mono text-mono-md">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-on-surface">License</span>
+              <select class="w-full px-3.5 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-body-md">
+                <option>MIT License</option>
+                <option>Apache 2.0</option>
+                <option>GPL v3</option>
+              </select>
+            </label>
+            <label class="flex items-center gap-3 pt-5 cursor-pointer">
+              <input type="checkbox" class="rounded bg-surface-container-lowest border-outline-variant text-primary-container focus:ring-primary">
+              <span class="font-label text-label-md text-on-surface">Feature on Homepage</span>
+            </label>
+          </div>
+        </section>
+      </form>
+    </main>
+  </div>
+
+
+</body></html>
