@@ -77,6 +77,14 @@ function AppRoutes() {
     }
   }, [cleanPath, settings.brandName, settings.metaTitleSuffix, projects, playlists]);
 
+  useEffect(() => {
+    const iconHref = settings.logoUrl || '/assets/aistudio/image_c87f5c3f.png';
+    const iconLink = document.querySelector("link[rel='icon']") as HTMLLinkElement | null;
+    if (iconLink && iconLink.href !== iconHref) {
+      iconLink.href = iconHref;
+    }
+  }, [settings.logoUrl]);
+
   if (cleanPath === '/login') {
     return <LoginPage />;
   }
