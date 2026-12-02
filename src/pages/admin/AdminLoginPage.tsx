@@ -5,6 +5,9 @@ import { useVault } from '../../context/VaultContext';
 export function AdminLoginPage() {
   const {
     settings,
+    signingIn,
+    authError,
+    clearAuthError,
     isAuthenticated,
     isAdmin,
     userEmail,
@@ -96,10 +99,35 @@ export function AdminLoginPage() {
           </div>
         ) : (
           <div className="flex flex-col gap-4">
+            {authError && (
+              <div
+                role="alert"
+                className="p-3.5 rounded-md bg-error-container text-on-error-container flex items-start gap-2.5 text-left"
+              >
+                <span className="material-symbols-outlined shrink-0 mt-0.5 text-title-md" aria-hidden="true">
+                  error
+                </span>
+                <p className="font-body text-body-sm flex-1 leading-relaxed break-words">
+                  {authError}
+                </p>
+                <button
+                  type="button"
+                  onClick={clearAuthError}
+                  aria-label="Dismiss error"
+                  className="shrink-0 opacity-80 hover:opacity-100 cursor-pointer"
+                >
+                  <span className="material-symbols-outlined text-title-sm" aria-hidden="true">
+                    close
+                  </span>
+                </button>
+              </div>
+            )}
+
             <button
               type="button"
               onClick={handleGoogleLogin}
-              className="w-full inline-flex items-center justify-center gap-3 px-5 py-3 rounded bg-primary-container text-on-primary-container font-label text-label-lg hover:bg-inverse-primary transition-colors duration-state-change cursor-pointer"
+              disabled={signingIn}
+              className="w-full inline-flex items-center justify-center gap-3 px-5 py-3 rounded bg-primary-container text-on-primary-container font-label text-label-lg hover:bg-inverse-primary disabled:opacity-60 disabled:cursor-not-allowed transition-colors duration-state-change cursor-pointer"
             >
               <svg className="w-5 h-5 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
                 <path
@@ -119,7 +147,7 @@ export function AdminLoginPage() {
                   d="M12.18 6.94c1.47 0 2.79.51 3.83 1.5l2.87-2.87C17.13 3.94 14.88 3 12.18 3 8.27 3 4.89 5.23 3.24 8.51l3.33 2.56c.79-2.37 3-4.13 5.61-4.13z"
                 />
               </svg>
-              <span>Continue with Google</span>
+              <span>{signingIn ? 'Signing in...' : 'Continue with Google'}</span>
             </button>
           </div>
         )}

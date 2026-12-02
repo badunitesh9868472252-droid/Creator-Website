@@ -53,6 +53,9 @@ export interface ToastMessage {
 
 interface VaultContextValue {
   authReady: boolean;
+  signingIn: boolean;
+  authError: string | null;
+  clearAuthError: () => void;
   firebaseUser: User | null;
   userProfile: UserProfile | null;
   userEmail: string | null;
@@ -132,6 +135,8 @@ export function formatTodayLabel(): string {
 
 export function VaultProvider({ children }: { children: React.ReactNode }) {
   const [authReady, setAuthReady] = useState(false);
+  const [signingIn, setSigningIn] = useState(false);
+  const [authError, setAuthError] = useState<string | null>(null);
   const [firebaseUser, setFirebaseUser] = useState<User | null>(null);
   const [userProfile, setUserProfile] = useState<UserProfile | null>(null);
   const [userEmail, setUserEmail] = useState<string | null>(null);
@@ -179,6 +184,10 @@ export function VaultProvider({ children }: { children: React.ReactNode }) {
       ? 'admin'
       : 'user'
     : null;
+
+  const clearAuthError = useCallback(() => {
+    setAuthError(null);
+  }, []);
 
   const dismissToast = useCallback((id: string) => {
     setToasts((prev) => prev.filter((t) => t.id !== id));
@@ -577,29 +586,71 @@ export function VaultProvider({ children }: { children: React.ReactNode }) {
     user: User;
     role: UserRole;
   } | null> => {
+    if (signingIn) return null;
+    setSigningIn(true);
+    setAuthError(null);
+
     try {
-      const cred = await signInWithPopup(auth, googleProvider);
-      const role = await ensureUserProvisioned(cred.user);
-      showToast(
-        role === 'admin'
-          ? `Signed in as Admin (${cred.user.displayName || cred.user.email})`
-          : `Signed in as ${cred.user.displayName || cred.user.email}`,
-        'success'
-      );
-      return { user: cred.user, role };
-    } catch (error: unknown) {
-      const code = (error as { code?: string })?.code;
-      if (code === 'auth/popup-closed-by-user' || code === 'auth/cancelled-popup-request') {
-        showToast('Google sign-in was cancelled', 'info');
+      let cred;
+      try {
+        cred = await signInWithPopup(auth, googleProvider);
+      } catch (authErr: unknown) {
+        const errObj = authErr as { code?: string; message?: string };
+        const code = errObj?.code || '';
+        const host = typeof window !== 'undefined' ? window.location.hostname : 'this domain';
+
+        if (code === 'auth/popup-closed-by-user' || code === 'auth/cancelled-popup-request') {
+          showToast('Google sign-in was cancelled', 'info');
+          return null;
+        }
+
+        let friendly = 'Unable to sign in with Google. Please try again.';
+        if (code === 'auth/unauthorized-domain') {
+          friendly = `Domain "${host}" is not authorized for Firebase Authentication. Add "${host}" in Firebase Console → Authentication → Settings → Authorized domains.`;
+        } else if (code === 'auth/popup-blocked') {
+          friendly =
+            'The Google sign-in popup was blocked by your browser. Please allow popups for this site and try again.';
+        } else if (code === 'auth/operation-not-allowed') {
+          friendly =
+            'Google sign-in is not enabled in Firebase Authentication. Enable the Google provider in Firebase Console.';
+        } else if (code === 'auth/network-request-failed') {
+          friendly =
+            'Network error while contacting Google Authentication. Check your internet connection or ad-blocker and try again.';
+        } else if (code) {
+          friendly = `Google sign-in failed (${code}). ${errObj?.message || ''}`.trim();
+        }
+
+        setAuthError(friendly);
+        showToast(friendly, 'error');
+        console.error('Google Sign-In error:', code, authErr);
         return null;
       }
-      showToast('Unable to sign in with Google. Please try again.', 'error');
-      console.error('Google Sign-In error:', error);
-      return null;
+
+      try {
+        const role = await ensureUserProvisioned(cred.user);
+        showToast(
+          role === 'admin'
+            ? `Signed in as Admin (${cred.user.displayName || cred.user.email})`
+            : `Signed in as ${cred.user.displayName || cred.user.email}`,
+          'success'
+        );
+        return { user: cred.user, role };
+      } catch (provErr: unknown) {
+        const msg = provErr instanceof Error ? provErr.message : String(provErr);
+        const friendly =
+          'Signed in with Google, but failed to initialize your user profile in Firestore. Please check your connection or Firestore rules.';
+        setAuthError(friendly);
+        showToast(friendly, 'error');
+        console.error('Post-sign-in provisioning error:', msg, provErr);
+        return null;
+      }
+    } finally {
+      setSigningIn(false);
     }
-  }, [ensureUserProvisioned, showToast]);
+  }, [ensureUserProvisioned, showToast, signingIn]);
 
   const logout = useCallback(async () => {
+    setAuthError(null);
     await signOut(auth);
     showToast('Signed out', 'info');
   }, [showToast]);
@@ -1024,6 +1075,9 @@ export function VaultProvider({ children }: { children: React.ReactNode }) {
     <VaultContext.Provider
       value={{
         authReady,
+        signingIn,
+        authError,
+        clearAuthError,
         firebaseUser,
         userProfile,
         userEmail,
